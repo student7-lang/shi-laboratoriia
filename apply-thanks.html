@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заявку прийнято — ШІ-Лабораторія</title>
+<script>
+  /* Тема до першого малювання, щоб не блимало. Без збереженого вибору — системна тема. */
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/bundle.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html#modules">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="adults.html">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--primary" href="apply.html">Залишити заявку на курс</a>
+        <a class="ds-btn ds-btn--secondary" href="login.html">Увійти до курсу</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="ds-btn ds-btn--secondary" href="login.html">Увійти до курсу</a>
+      <!-- У course/ замість кнопки вище:
+      <span class="site-user"><span>[Ім’я учня]</span></span>
+      <a class="ds-btn ds-btn--secondary" href="../logout">Вийти</a>
+      -->
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main" tabindex="-1">
+  <div class="container page-narrow">
+    <!-- Етап до рішення замовника: форма ще нікуди не надсилає дані. Коли з’явиться адреса для заявок — підключити надсилання (POST, без даних в адресі). -->
+    <div class="ds-success">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m8 12 3 3 5-6"/></svg>
+      <span>Заявку прийнято. Учитель напише на вказаний email.</span>
+    </div>
+    <h1>Дякуємо за заявку!</h1>
+    <h2>Що буде далі</h2>
+    <ol class="steps-list measure">
+      <li>Учитель перевірить заявку й напише на вказаний email.</li>
+      <li>Якщо тобі менше 18, батьки або опікун дають згоду на участь у курсі.</li>
+      <li>Учитель відкриває тобі доступ: ти входиш до курсу через шкільний акаунт Google і бачиш модулі та уроки.</li>
+    </ol>
+    <p class="measure">Поки чекаєш — подивись, з яких модулів складається курс, або покажи батькам сторінку про згоду.</p>
+    <div class="btn-row">
+      <a class="ds-btn ds-btn--primary" href="index.html#modules">Подивитися модулі</a>
+      <a class="ds-btn ds-btn--secondary" href="adults.html#consent">Для батьків: як працює згода</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="adults.html">Для батьків і вчителів</a></li>
+        <li><a href="privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

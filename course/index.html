@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Модулі курсу — ШІ-Лабораторія</title>
+<script>
+  /* Тема до першого малювання, щоб не блимало. Без збереженого вибору — системна тема. */
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/bundle.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="../index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="../course/index.html" aria-current="page">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="../adults.html">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--secondary" href="../login.html">Вийти</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <!-- Крок 8: замінити адресу на вихід хостингу (після виходу — ../login.html). -->
+      <a class="ds-btn ds-btn--secondary" href="../login.html">Вийти</a>
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main" tabindex="-1">
+  <div class="container page-stack">
+    <div class="text-section">
+      <h1>Модулі курсу</h1>
+      <p class="lead">7 модулів, одне заняття на тиждень. Модуль 2 «Безпека та етика» обов’язковий: пройди його перед практикою з ChatGPT, Codex і Gemini.</p>
+    </div>
+    <ol class="course-modules">
+        <li class="card course-module">
+          <span class="module__num" aria-hidden="true">1</span>
+          <div class="course-module__body">
+            <h2 class="card__title">Модуль 1. Знайомство з ШІ</h2>
+            <p class="small muted">4 год · 4 уроки</p>
+            <p>Що таке мовні моделі, як вони «думають» і де помиляються.</p>
+            <ul class="course-lessons small"><li><a href="lessons/1-1.html">Урок 1. Що таке штучний інтелект і мовні моделі</a> <span data-lesson-state="lesson-1-1-done"></span></li><li><a href="lessons/1-2.html">Урок 2. Чому ШІ помиляється</a> <span data-lesson-state="lesson-1-2-done"></span></li><li><a href="lessons/1-3.html">Урок 3. ChatGPT, Codex і Gemini: огляд</a> <span data-lesson-state="lesson-1-3-done"></span></li><li><a href="lessons/1-4.html">Урок 4. Одне поняття — три пояснення</a> <span data-lesson-state="lesson-1-4-done"></span></li></ul>
+            <div class="ds-mini" data-progress-keys="lesson-1-1-done lesson-1-2-done lesson-1-3-done lesson-1-4-done"><div class="ds-progress__bar" role="progressbar" aria-label="Прогрес модуля 1" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-valuetext="Пройдено 0 з 4 уроків"><div class="ds-progress__fill" style="width:0%"></div></div><span class="small" data-progress-text>0 з 4 уроків</span></div>
+            <div class="btn-row"><a class="ds-btn ds-btn--secondary" href="module-1.html">Відкрити модуль 1</a></div>
+          </div>
+        </li><li class="card course-module course-module--open">
+          <span class="module__num" aria-hidden="true">2</span>
+          <div class="course-module__body">
+            <h2 class="card__title">Модуль 2. Безпека та етика <span class="badge-required">Обов’язковий</span></h2>
+            <p class="small muted">5 год · 4 уроки</p>
+            <p>Особисті дані, фейки, академічна доброчесність. Відкриває практику.</p>
+            <ul class="course-lessons small"><li><a href="lessons/2-1.html">Урок 1. Особисті дані та ШІ</a> <span data-lesson-state="lesson-2-1-done"></span></li><li><a href="lessons/2-2.html">Урок 2. Фейки й перевірка фактів</a> <span data-lesson-state="lesson-2-2-done"></span></li><li><a href="lessons/2-3.html">Урок 3. Академічна доброчесність</a> <span data-lesson-state="lesson-2-3-done"></span></li><li><a href="lessons/2-4.html">Урок 4. Угода учня</a> <span data-lesson-state="lesson-2-4-done"></span></li></ul>
+            <div class="ds-mini" data-progress-keys="lesson-2-1-done lesson-2-2-done lesson-2-3-done lesson-2-4-done"><div class="ds-progress__bar" role="progressbar" aria-label="Прогрес модуля 2" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-valuetext="Пройдено 0 з 4 уроків"><div class="ds-progress__fill" style="width:0%"></div></div><span class="small" data-progress-text>0 з 4 уроків</span></div>
+            <div class="btn-row"><a class="ds-btn ds-btn--primary" href="module-2.html">Відкрити модуль 2</a></div>
+          </div>
+        </li><li class="card course-module">
+          <span class="module__num" aria-hidden="true">3</span>
+          <div class="course-module__body">
+            <h2 class="card__title">Модуль 3. Промптинг</h2>
+            <p class="small muted">4 год · 4 уроки</p>
+            <p>Як ставити запитання й завдання штучному інтелекту.</p>
+            <ul class="course-lessons small"><li><a href="lessons/3-1.html">Урок 1. Будова доброго промпту</a> <span data-lesson-state="lesson-3-1-done"></span></li><li><a href="lessons/3-2.html">Урок 2. Покращуємо «погані» промпти</a> <span data-lesson-state="lesson-3-2-done"></span></li><li><a href="lessons/3-3.html">Урок 3. Уточнення та ітерації</a> <span data-lesson-state="lesson-3-3-done"></span></li><li><a href="lessons/3-4.html">Урок 4. Промпти українською та англійською</a> <span data-lesson-state="lesson-3-4-done"></span></li></ul>
+            <div class="ds-mini" data-progress-keys="lesson-3-1-done lesson-3-2-done lesson-3-3-done lesson-3-4-done"><div class="ds-progress__bar" role="progressbar" aria-label="Прогрес модуля 3" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-valuetext="Пройдено 0 з 4 уроків"><div class="ds-progress__fill" style="width:0%"></div></div><span class="small" data-progress-text>0 з 4 уроків</span></div>
+            <div class="btn-row"><a class="ds-btn ds-btn--secondary" href="module-3.html">Відкрити модуль 3</a></div>
+          </div>
+        </li><li class="card course-module">
+          <span class="module__num" aria-hidden="true">4</span>
+          <div class="course-module__body">
+            <h2 class="card__title">Модуль 4. ChatGPT для навчання</h2>
+            <p class="small muted">5 год · 5 уроків</p>
+            <p>Пояснення тем, підготовка до НМТ, конспекти.</p>
+            <ul class="course-lessons small"><li><a href="lessons/4-1.html">Урок 1. ChatGPT як репетитор</a> <span data-lesson-state="lesson-4-1-done"></span></li><li><a href="lessons/4-2.html">Урок 2. План повторення й самоперевірка</a> <span data-lesson-state="lesson-4-2-done"></span></li><li><a href="lessons/4-3.html">Урок 3. Підготовка до НМТ</a> <span data-lesson-state="lesson-4-3-done"></span></li><li><a href="lessons/4-4.html">Урок 4. Конспект і перевірка з підручником</a> <span data-lesson-state="lesson-4-4-done"></span></li><li><a href="lessons/4-5.html">Урок 5. Робота з текстами</a> <span data-lesson-state="lesson-4-5-done"></span></li></ul>
+            <div class="ds-mini" data-progress-keys="lesson-4-1-done lesson-4-2-done lesson-4-3-done lesson-4-4-done lesson-4-5-done"><div class="ds-progress__bar" role="progressbar" aria-label="Прогрес модуля 4" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" aria-valuetext="Пройдено 0 з 5 уроків"><div class="ds-progress__fill" style="width:0%"></div></div><span class="small" data-progress-text>0 з 5 уроків</span></div>
+            <div class="btn-row"><a class="ds-btn ds-btn--secondary" href="module-4.html">Відкрити модуль 4</a></div>
+          </div>
+        </li><li class="card course-module">
+          <span class="module__num" aria-hidden="true">5</span>
+          <div class="course-module__body">
+            <h2 class="card__title">Модуль 5. Codex для програмування</h2>
+            <p class="small muted">7 год · 6 уроків</p>
+            <p>Перші програми, прості ігри, пошук помилок у коді. Заняття в комп’ютерному класі.</p>
+            <ul class="course-lessons small"><li><a href="lessons/5-1.html">Урок 1. Як працює Codex; ліміти; безпека коду</a> <span data-lesson-state="lesson-5-1-done"></span></li><li><a href="lessons/5-2.html">Урок 2. Налаштування Codex</a> <span data-lesson-state="lesson-5-2-done"></span></li><li><a href="lessons/5-3.html">Урок 3. Перша програма: кнопка</a> <span data-lesson-state="lesson-5-3-done"></span></li><li><a href="lessons/5-4.html">Урок 4. Знайди помилку в коді</a> <span data-lesson-state="lesson-5-4-done"></span></li><li><a href="lessons/5-5.html">Урок 5. Як читати код від Codex</a> <span data-lesson-state="lesson-5-5-done"></span></li><li><a href="lessons/5-6.html">Урок 6. Проста гра</a> <span data-lesson-state="lesson-5-6-done"></span></li></ul>
+            <div class="ds-mini" data-progress-keys="lesson-5-1-done lesson-5-2-done lesson-5-3-done lesson-5-4-done lesson-5-5-done lesson-5-6-done"><div class="ds-progress__bar" role="progressbar" aria-label="Прогрес модуля 5" aria-valuemin="0" aria-valuemax="6" aria-valuenow="0" aria-valuetext="Пройдено 0 з 6 уроків"><div class="ds-progress__fill" style="width:0%"></div></div><span class="small" data-progress-text>0 з 6 уроків</span></div>
+            <div class="btn-row"><a class="ds-btn ds-btn--secondary" href="module-5.html">Відкрити модуль 5</a></div>
+          </div>
+        </li><li class="card course-module">
+          <span class="module__num" aria-hidden="true">6</span>
+          <div class="course-module__body">
+            <h2 class="card__title">Модуль 6. Gemini</h2>
+            <p class="small muted">4 год · 4 уроки</p>
+            <p>Google-сервіси, картки й тести, пошук і перевірка джерел.</p>
+            <ul class="course-lessons small"><li><a href="lessons/6-1.html">Урок 1. Gemini у Google-сервісах і Classroom</a> <span data-lesson-state="lesson-6-1-done"></span></li><li><a href="lessons/6-2.html">Урок 2. Картки й тест з Gemini</a> <span data-lesson-state="lesson-6-2-done"></span></li><li><a href="lessons/6-3.html">Урок 3. Пошук і перевірка джерел</a> <span data-lesson-state="lesson-6-3-done"></span></li><li><a href="lessons/6-4.html">Урок 4. Тріо ШІ: той самий запит у трьох інструментах</a> <span data-lesson-state="lesson-6-4-done"></span></li></ul>
+            <div class="ds-mini" data-progress-keys="lesson-6-1-done lesson-6-2-done lesson-6-3-done lesson-6-4-done"><div class="ds-progress__bar" role="progressbar" aria-label="Прогрес модуля 6" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-valuetext="Пройдено 0 з 4 уроків"><div class="ds-progress__fill" style="width:0%"></div></div><span class="small" data-progress-text>0 з 4 уроків</span></div>
+            <div class="btn-row"><a class="ds-btn ds-btn--secondary" href="module-6.html">Відкрити модуль 6</a></div>
+          </div>
+        </li><li class="card course-module">
+          <span class="module__num" aria-hidden="true">7</span>
+          <div class="course-module__body">
+            <h2 class="card__title">Модуль 7. Фінальний проєкт</h2>
+            <p class="small muted">5 год · 4 уроки</p>
+            <p>Власний проєкт із трьома інструментами — у портфоліо.</p>
+            <ul class="course-lessons small"><li><a href="lessons/7-1.html">Урок 1. Ідея та план</a> <span data-lesson-state="lesson-7-1-done"></span></li><li><a href="lessons/7-2.html">Урок 2. Робота над проєктом</a> <span data-lesson-state="lesson-7-2-done"></span></li><li><a href="lessons/7-3.html">Урок 3. Перевірка фактів і портфоліо</a> <span data-lesson-state="lesson-7-3-done"></span></li><li><a href="lessons/7-4.html">Урок 4. Презентація</a> <span data-lesson-state="lesson-7-4-done"></span></li></ul>
+            <div class="ds-mini" data-progress-keys="lesson-7-1-done lesson-7-2-done lesson-7-3-done lesson-7-4-done"><div class="ds-progress__bar" role="progressbar" aria-label="Прогрес модуля 7" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-valuetext="Пройдено 0 з 4 уроків"><div class="ds-progress__fill" style="width:0%"></div></div><span class="small" data-progress-text>0 з 4 уроків</span></div>
+            <div class="btn-row"><a class="ds-btn ds-btn--secondary" href="module-7.html">Відкрити модуль 7</a></div>
+          </div>
+        </li>
+    </ol>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="../adults.html">Для батьків і вчителів</a></li>
+        <li><a href="../privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

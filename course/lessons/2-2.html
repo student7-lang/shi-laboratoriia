@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Урок: Фейки й перевірка фактів — ШІ-Лабораторія</title>
+<script>
+  /* Тема до першого малювання, щоб не блимало. Без збереженого вибору — системна тема. */
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../assets/css/bundle.css">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="../../index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="../../course/index.html" aria-current="page">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="../../adults.html">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--secondary" href="../../login.html">Вийти</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <!-- Крок 8: замінити адресу на вихід хостингу (після виходу — ../../login.html). -->
+      <a class="ds-btn ds-btn--secondary" href="../../login.html">Вийти</a>
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main" tabindex="-1">
+  <div class="container lesson-page">
+    <nav aria-label="Ви тут">
+      <ol class="crumbs">
+        <li><a href="../index.html">Модулі курсу</a></li>
+        <li><a href="../module-2.html">Модуль 2. Безпека та етика</a></li>
+        <li aria-current="page">Урок 2</li>
+      </ol>
+    </nav>
+    <div class="lesson-layout">
+      <aside class="card lesson-aside" aria-label="Уроки модуля 2">
+        <p class="small muted lesson-aside__title">Модуль 2. Безпека та етика</p>
+        <ol class="aside-list"><li><a href="2-1.html"><span>1. Особисті дані та ШІ</span><span data-lesson-state="lesson-2-1-done"></span></a></li><li><a href="2-2.html" aria-current="page"><span>2. Фейки й перевірка фактів</span><span data-lesson-state="lesson-2-2-done"></span></a></li><li><a href="2-3.html"><span>3. Академічна доброчесність</span><span data-lesson-state="lesson-2-3-done"></span></a></li><li><a href="2-4.html"><span>4. Угода учня</span><span data-lesson-state="lesson-2-4-done"></span></a></li></ol>
+      </aside>
+      <article class="lesson-main">
+        <header class="lesson-head">
+          <p class="eyebrow">Модуль 2, урок 2, обов’язковий</p>
+          <h1 class="lesson-title">Фейки й перевірка фактів</h1>
+          <p class="lead">Після уроку ти вмітимеш знаходити помилки у відповідях ШІ й перевіряти факти за трьома кроками.</p>
+        </header>
+        <section class="lesson-section">
+          <h2>Чому ШІ помиляється</h2>
+          <p>Мовна модель не «знає» факти, як довідник. Вона складає найімовірніше продовження тексту. Тому відповідь може звучати впевнено, але містити неправильну дату, вигадану цитату чи посилання на джерело, якого не існує.</p>
+          <p>Такі помилки трапляються в усіх інструментах — і в ChatGPT, і в Gemini. Код від Codex теж буває з помилками: програму треба запустити й перевірити.</p>
+        </section><section class="lesson-section">
+          <h2>Як перевірити відповідь за три кроки</h2>
+          <ol class="steps-list"><li><strong>Знайди твердження, яке можна перевірити:</strong> дату, число, ім’я, назву, цитату.</li><li><strong>Перевір його в незалежному надійному джерелі:</strong> підручнику, енциклопедії, офіційному сайті установи.</li><li><strong>Відкрий посилання, якщо ШІ його дав:</strong> переконайся, що сторінка існує і на ній написано саме те, що стверджує ШІ.</li></ol>
+        </section><section class="lesson-section lesson-section--wide" aria-labelledby="l2-ex">
+          <h2 id="l2-ex">Приклад: знайди помилку</h2>
+          <div class="ds-prompt">
+            <span class="ds-prompt__tool">Відповідь ШІ на запитання «Коли й навіщо збудували Ейфелеву вежу?»</span>
+            <pre>Ейфелеву вежу збудували 1899 року для Олімпійських ігор у Парижі.</pre>
+            <details class="reveal">
+              <summary>Показати розбір</summary>
+              <p>Тут дві помилки. Вежу завершили 1889 року, а збудували її для Всесвітньої виставки в Парижі, а не для Олімпійських ігор. Обидва факти легко перевірити в енциклопедії — саме так і варто робити з кожною датою від ШІ.</p>
+            </details>
+          </div>
+        </section><aside class="safety-block lesson-safety" aria-label="Безпека">
+          <div class="safety-block__icon"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="text-section">
+            <p class="safety-title">Безпека</p>
+            <p>Не поширюй новину, фото чи відео, доки не перевірив, звідки вони. Зображення й відео теж можна згенерувати штучним інтелектом: шукай першоджерело через пошук за зображенням.</p>
+          </div>
+        </aside><section class="lesson-section lesson-section--wide" aria-labelledby="l2-trio">
+          <h2 id="l2-trio">Тріо ШІ: як перевіряти</h2>
+          <ul class="card-grid"><li class="card trio-card"><h3 class="card__title"><span class="ds-tab__dot ds-tab__dot--chatgpt" aria-hidden="true"></span>ChatGPT</h3><p class="small muted">Може шукати в інтернеті й показувати посилання. Відкривай їх і перевіряй, чи джерело справді каже те саме.</p></li><li class="card trio-card"><h3 class="card__title"><span class="ds-tab__dot ds-tab__dot--codex" aria-hidden="true"></span>Codex</h3><p class="small muted">Код може не працювати або працювати неправильно. Запусти програму й перевір на кількох прикладах.</p></li><li class="card trio-card"><h3 class="card__title"><span class="ds-tab__dot ds-tab__dot--gemini" aria-hidden="true"></span>Gemini</h3><p class="small muted">Має функцію перевірки відповіді через Пошук Google, але й вона не замінює підручник чи офіційне джерело.</p></li></ul>
+        </section><section class="card lesson-task" aria-labelledby="l2-task">
+          <div class="lesson-task__head"><h2 id="l2-task">Практичне завдання</h2></div>
+          <p>Перевір три твердження, які міг дати ШІ. Для кожного напиши: правда чи ні, і в якому джерелі ти це перевірив.</p>
+          <ol class="steps-list"><li>Ейфелеву вежу збудували 1899 року.</li><li>На рівні моря вода кипить за 100 °C.</li><li>Людина використовує лише 10 % свого мозку.</li></ol>
+          <p><strong>Як здати:</strong> відповіді з назвами джерел здай у завданні до цього уроку в Google Classroom.</p>
+        </section>
+        <section class="lesson-end">
+          <div class="btn-row btn-row--center">
+            <button type="button" class="ds-btn ds-btn--primary" data-done-key="lesson-2-2-done" aria-pressed="false"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Позначити урок пройденим</span></button>
+            <span class="done-status small" role="status"></span>
+          </div>
+          <p class="small muted">Позначка зберігається лише на цьому пристрої й не замінює зарахування вчителем у Google Classroom.</p>
+          <nav class="btn-row" aria-label="Навігація між уроками"><a class="ds-btn ds-btn--secondary" href="2-1.html">Попередній урок: Особисті дані та ШІ</a><a class="ds-btn ds-btn--secondary" href="2-3.html">Наступний урок: Академічна доброчесність</a></nav>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="../../adults.html">Для батьків і вчителів</a></li>
+        <li><a href="../../privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

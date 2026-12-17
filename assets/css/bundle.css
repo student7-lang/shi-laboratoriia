@@ -1,0 +1,155 @@
+/* ШІ-Лабораторія — стилі компонентів. Усі кольори, відступи й радіуси — з токенів (tokens.css). */
+
+.ds-root{font-family:var(--font-sans);font-size:var(--font-size-body);line-height:var(--line-height-body);color:var(--text);background:var(--bg)}
+.ds-root *,.ds-root *::before,.ds-root *::after{box-sizing:border-box}
+.ds-ico{flex:0 0 auto;width:var(--icon-sm);height:var(--icon-sm)}
+.ds-ico--xs{width:var(--icon-xs);height:var(--icon-xs)}
+.ds-ico--lg{width:var(--icon-lg);height:var(--icon-lg)}
+.ds-vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.ds-row{display:flex;flex-wrap:wrap;gap:var(--space-4);align-items:center}
+.ds-stack{display:flex;flex-direction:column;gap:var(--space-2)}
+.ds-label-s{font-size:var(--font-size-caption);line-height:var(--line-height-caption);font-weight:600;color:var(--text-muted)}
+
+/* Фокус — однаковий для всіх елементів керування */
+.ds-root :is(a,button,input,textarea,select,[tabindex]):focus-visible,.ds-root .is-focus{outline:var(--focus-width) solid var(--focus);outline-offset:var(--focus-offset)}
+
+/* ---------- Кнопки ---------- */
+.ds-btn{font:inherit;font-weight:700;font-size:var(--font-size-body);line-height:var(--line-height-label);min-height:var(--control-height);padding:0 var(--space-6);display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);border-radius:var(--radius-md);border:var(--border-width) solid transparent;cursor:pointer;text-decoration:none}
+.ds-btn--primary{background:var(--accent);color:var(--text-on-accent)}
+.ds-btn--primary:hover,.ds-btn--primary.is-hover{background:var(--accent-hover)}
+.ds-btn--primary:active,.ds-btn--primary.is-active{background:var(--accent-pressed)}
+.ds-btn--secondary{background:var(--card);color:var(--text);border-color:var(--border-strong)}
+.ds-btn--secondary:hover,.ds-btn--secondary.is-hover{background:var(--accent-soft)}
+.ds-btn--secondary:active,.ds-btn--secondary.is-active{background:var(--accent-soft);border-color:var(--text)}
+.ds-btn:disabled,.ds-btn[aria-disabled="true"]{background:var(--disabled-bg);color:var(--disabled-text);border-color:var(--disabled-text);cursor:not-allowed}
+.ds-btn[aria-busy="true"]{cursor:progress}
+.ds-btn[aria-busy="true"] .ds-ico{animation:ds-spin 1s linear infinite}
+@keyframes ds-spin{to{transform:rotate(360deg)}}
+[data-theme="dark"] .ds-btn--primary{box-shadow:var(--glow-accent)}
+@media (prefers-reduced-motion:reduce){.ds-btn .ds-ico{animation:none!important}[data-theme="dark"] .ds-btn--primary{box-shadow:none}}
+
+/* ---------- Поля форми ---------- */
+.ds-form{display:flex;flex-direction:column;gap:var(--space-6);max-width:var(--measure-text)}
+.ds-field{display:flex;flex-direction:column;gap:var(--space-2)}
+.ds-field__label{font-weight:700}
+.ds-field__hint{font-size:var(--font-size-small);line-height:var(--line-height-small);color:var(--text-muted)}
+.ds-input{font:inherit;min-height:var(--control-height);padding:var(--space-3) var(--space-4);border:var(--border-width) solid var(--border-strong);border-radius:var(--radius-md);background:var(--card);color:var(--text);width:100%}
+.ds-input:hover{border-color:var(--text-muted)}
+.ds-input:disabled{background:var(--disabled-bg);color:var(--disabled-text);border-color:var(--disabled-text)}
+.ds-input[aria-invalid="true"]{border:var(--border-width-strong) solid var(--error)}
+.ds-field__error{display:flex;gap:var(--space-2);align-items:flex-start;font-size:var(--font-size-small);line-height:var(--line-height-small);font-weight:600;color:var(--error)}
+.ds-field__error[hidden]{display:none}
+.ds-check{display:flex;gap:var(--space-3);align-items:flex-start;cursor:pointer}
+.ds-check input{width:var(--checkbox-size);height:var(--checkbox-size);margin:0;flex:0 0 var(--checkbox-size);accent-color:var(--accent)}
+.ds-check input[aria-invalid="true"]{outline:var(--border-width-strong) solid var(--error);outline-offset:var(--focus-offset)}
+.ds-summary{border-radius:var(--radius-md);background:var(--error-soft);color:var(--error-text);padding:var(--space-4)}
+.ds-summary[hidden]{display:none}
+.ds-summary ul{margin:var(--space-2) 0 0;padding-left:var(--space-6)}
+.ds-summary a{color:var(--error-text)}
+.ds-success{border-radius:var(--radius-md);background:var(--success-soft);color:var(--success-text);padding:var(--space-4);display:flex;gap:var(--space-2);align-items:flex-start;font-weight:600}
+.ds-success[hidden]{display:none}
+
+/* ---------- Мітки стану ---------- */
+.ds-chip{display:inline-flex;align-items:center;gap:var(--space-2);font-size:var(--font-size-small);line-height:var(--line-height-small);font-weight:600;padding:var(--space-half) var(--space-3);border-radius:var(--radius-pill);white-space:nowrap}
+.ds-chip--done{background:var(--success-soft);color:var(--success-text)}
+.ds-chip--current{background:var(--accent-soft);color:var(--text)}
+.ds-chip--locked{background:var(--code-bg);color:var(--text-muted)}
+.ds-chip--sent{background:var(--code-bg);color:var(--text)}
+.ds-chip--review{background:var(--accent-soft);color:var(--text)}
+.ds-chip--rework{background:var(--warning-soft);color:var(--warning-text)}
+.ds-chip--todo{background:var(--card);color:var(--text-muted);border:var(--border-width) solid var(--border-strong)}
+
+/* ---------- Картка уроку ---------- */
+.ds-lesson{display:flex;flex-direction:column;gap:var(--space-2);padding:var(--space-6);border:var(--border-width) solid var(--border);border-radius:var(--radius-md);background:var(--card);color:var(--text);text-decoration:none;min-width:0}
+a.ds-lesson:hover{border-color:var(--border-strong)}
+.ds-lesson--current{border:var(--border-width-strong) solid var(--accent)}
+.ds-lesson--locked{background:var(--bg);color:var(--text-muted)}
+.ds-lesson__meta{font-size:var(--font-size-small);line-height:var(--line-height-small);color:var(--text-muted)}
+.ds-lesson__title{margin:0;font-size:var(--font-size-h4);line-height:var(--line-height-h4);font-weight:700}
+.ds-lesson__foot{display:flex;flex-wrap:wrap;gap:var(--space-2);align-items:center;margin-top:var(--space-2)}
+
+/* ---------- Прогрес модуля ---------- */
+.ds-progress{display:flex;flex-direction:column;gap:var(--space-3);max-width:var(--measure-text)}
+.ds-progress__head{display:flex;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap}
+.ds-progress__bar{height:var(--progress-height);border-radius:var(--radius-pill);background:var(--code-bg);overflow:hidden;outline:var(--border-width) solid var(--border);outline-offset:calc(-1 * var(--border-width))}
+.ds-progress__fill{height:100%;background:var(--accent);border-radius:var(--radius-pill)}
+.ds-progress__steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:var(--space-1)}
+.ds-progress__steps li{display:flex;align-items:center;gap:var(--space-2);font-size:var(--font-size-small);line-height:var(--line-height-small)}
+.ds-progress__steps .is-done{color:var(--success)}
+.ds-progress__steps .is-current{color:var(--text);font-weight:700}
+.ds-progress__steps .is-locked{color:var(--text-muted)}
+
+/* ---------- Відео ---------- */
+.ds-video{display:flex;flex-direction:column;gap:var(--space-3);max-width:var(--media-max)}
+.ds-video__frame{position:relative;aspect-ratio:16/9;border-radius:var(--radius-md);background:var(--code-bg);border:var(--border-width) solid var(--border);display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ds-video__play{width:var(--play-size);height:var(--play-size);border-radius:var(--radius-pill);border:none;background:var(--accent);color:var(--text-on-accent);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.ds-video__time{position:absolute;right:var(--space-3);bottom:var(--space-3);font-family:var(--font-mono);font-size:var(--font-size-small);line-height:var(--line-height-small);padding:0 var(--space-2);border-radius:var(--radius-sm);background:var(--card);color:var(--text)}
+.ds-video__bar{display:flex;flex-wrap:wrap;gap:var(--space-2);align-items:center}
+.ds-video details{border:var(--border-width) solid var(--border);border-radius:var(--radius-md);background:var(--card);padding:0 var(--space-4)}
+.ds-video summary{min-height:var(--target-min);display:flex;align-items:center;gap:var(--space-2);font-weight:700;cursor:pointer}
+.ds-video details p{margin:0 0 var(--space-4);max-width:var(--measure-text)}
+
+/* ---------- Перемикачі ---------- */
+.ds-toggle{font:inherit;font-size:var(--font-size-small);font-weight:600;min-height:var(--target-min);min-width:var(--target-min);padding:0 var(--space-4);display:inline-flex;align-items:center;justify-content:center;gap:var(--space-2);border:var(--border-width) solid var(--border-strong);border-radius:var(--radius-pill);background:var(--card);color:var(--text);cursor:pointer}
+.ds-toggle:hover{background:var(--accent-soft)}
+.ds-toggle .ds-tick{display:none}
+.ds-toggle[aria-pressed="true"]{background:var(--accent-soft);font-weight:700}
+.ds-toggle[aria-pressed="true"] .ds-tick{display:inline}
+.ds-segment{display:inline-flex;gap:var(--space-2)}
+
+/* ---------- Блок промпту ---------- */
+.ds-prompt{display:flex;flex-direction:column;gap:var(--space-3);padding:var(--space-6);border:var(--border-width) solid var(--border);border-radius:var(--radius-md);background:var(--card);max-width:var(--media-max)}
+.ds-prompt__head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:var(--space-2)}
+.ds-prompt__tool{display:inline-flex;align-items:center;gap:var(--space-2);font-size:var(--font-size-small);line-height:var(--line-height-small);font-weight:600;color:var(--text-muted)}
+.ds-prompt__dot{width:var(--dot-size);height:var(--dot-size);border-radius:var(--radius-pill);background:var(--tool-chatgpt)}
+.ds-prompt pre{margin:0;font-family:var(--font-mono);font-size:var(--font-size-small);line-height:var(--line-height-small);background:var(--code-bg);color:var(--text);border-radius:var(--radius-sm);padding:var(--space-4);white-space:pre-wrap;overflow-wrap:anywhere}
+.ds-prompt__status{font-size:var(--font-size-small);line-height:var(--line-height-small);font-weight:600;display:inline-flex;gap:var(--space-2);align-items:center}
+.ds-prompt__status.is-ok{color:var(--success)}
+.ds-prompt__status.is-err{color:var(--error)}
+
+/* ---------- Таблиця куратора ---------- */
+.ds-table-wrap{overflow-x:auto;border:var(--border-width) solid var(--border);border-radius:var(--radius-md);background:var(--card)}
+.ds-table{border-collapse:collapse;width:100%;min-width:var(--table-min);font-size:var(--font-size-small);line-height:var(--line-height-small)}
+.ds-table caption{text-align:left;padding:var(--space-4);font-weight:700;font-size:var(--font-size-body)}
+.ds-table th,.ds-table td{text-align:left;padding:var(--space-3) var(--space-4);border-top:var(--border-width) solid var(--border);vertical-align:middle}
+.ds-table thead th{font-weight:700;color:var(--text-muted);background:var(--bg)}
+.ds-table tbody th{font-weight:600;white-space:nowrap}
+.ds-table td.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ds-mini{display:flex;align-items:center;gap:var(--space-2);min-width:var(--mini-progress-min)}
+.ds-mini .ds-progress__bar{flex:1 1 auto;height:var(--progress-height-s)}
+
+/* ---------- Примусові стани для документації (is-hover / is-focus / is-active) ---------- */
+.ds-theme{background:var(--bg);color:var(--text);padding:var(--space-4);border-radius:var(--radius-md);border:var(--border-width) solid var(--border);min-width:0}
+.ds-matrix{display:grid;grid-template-columns:var(--doc-state-col) minmax(0,1fr) minmax(0,1fr);gap:var(--space-3) var(--space-4);align-items:center}
+.ds-matrix__head{font-size:var(--font-size-small);line-height:var(--line-height-small);font-weight:700;color:var(--text-muted)}
+.ds-matrix__state{font-size:var(--font-size-small);line-height:var(--line-height-small);font-weight:600;color:var(--text-muted)}
+.ds-matrix > .ds-theme{display:flex;flex-wrap:wrap;gap:var(--space-3);align-items:center}
+.ds-input.is-hover{border-color:var(--text-muted)}
+.ds-check.is-hover input{outline:var(--border-width) solid var(--text-muted);outline-offset:var(--border-width)}
+.ds-check.is-focus{outline:none}.ds-check.is-focus input{outline:var(--focus-width) solid var(--focus);outline-offset:var(--focus-offset)}
+.ds-check input:disabled + span{color:var(--disabled-text)}
+.ds-toggle.is-hover{background:var(--accent-soft)}
+.ds-toggle.is-active,.ds-toggle:active{background:var(--accent-soft);border-color:var(--text)}
+.ds-toggle:disabled{background:var(--disabled-bg);color:var(--disabled-text);border-color:var(--disabled-text);cursor:not-allowed}
+a.ds-lesson.is-hover{border-color:var(--border-strong)}
+a.ds-lesson.is-active,a.ds-lesson:active{background:var(--accent-soft)}
+.ds-video__play:hover,.ds-video__play.is-hover{background:var(--accent-hover)}
+.ds-video__play:active,.ds-video__play.is-active{background:var(--accent-pressed)}
+.ds-video__play:disabled{background:var(--disabled-bg);color:var(--disabled-text);cursor:not-allowed}
+.ds-table tbody tr:hover,.ds-table tbody tr.is-hover{background:var(--accent-soft)}
+
+/* ---------- Вкладки «Тріо ШІ» ---------- */
+.ds-tabs{display:flex;flex-wrap:wrap;gap:var(--space-2)}
+.ds-tab{font:inherit;font-weight:600;min-height:var(--target-min);padding:0 var(--space-4);display:inline-flex;align-items:center;gap:var(--space-2);border:var(--border-width) solid var(--border-strong);border-radius:var(--radius-pill);background:var(--card);color:var(--text);cursor:pointer}
+.ds-tab__dot{width:var(--dot-size);height:var(--dot-size);border-radius:var(--radius-pill);flex:0 0 var(--dot-size)}
+.ds-tab__dot--chatgpt{background:var(--tool-chatgpt)}.ds-tab__dot--codex{background:var(--tool-codex)}.ds-tab__dot--gemini{background:var(--tool-gemini)}
+.ds-tab .ds-tick{display:none}
+.ds-tab:hover,.ds-tab.is-hover{background:var(--accent-soft)}
+.ds-tab:active,.ds-tab.is-active{background:var(--accent-soft);border-color:var(--text)}
+.ds-tab[aria-selected="true"]{background:var(--accent);color:var(--text-on-accent);border-color:var(--accent);font-weight:700;text-decoration:underline;text-decoration-thickness:var(--underline-width);text-underline-offset:var(--underline-offset)}
+.ds-tab[aria-selected="true"] .ds-tick{display:inline}
+.ds-tab[aria-selected="true"] .ds-tab__dot{box-shadow:0 0 0 var(--border-width-strong) var(--text-on-accent)}
+.ds-tab:disabled{background:var(--disabled-bg);color:var(--disabled-text);border-color:var(--disabled-text);cursor:not-allowed}
+[data-theme="dark"] .ds-tab[aria-selected="true"]{box-shadow:var(--glow-accent)}
+@media (prefers-reduced-motion:reduce){[data-theme="dark"] .ds-tab[aria-selected="true"]{box-shadow:none}}
+.ds-tabpanel{border-top:var(--border-width) solid var(--border);padding-top:var(--space-4);max-width:var(--measure-text)}

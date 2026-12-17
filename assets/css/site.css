@@ -1,0 +1,485 @@
+/* Стилі сайту «ШІ-Лабораторія». Лише токени з tokens.css; компоненти — класи ds-* з bundle.css.
+   Порядок підключення на кожній сторінці: fonts.css → tokens.css → bundle.css → site.css. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-body);
+}
+
+a { color: var(--accent); }
+a:hover { color: var(--accent-hover); }
+
+:where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
+  outline: var(--focus-width) solid var(--focus);
+  outline-offset: var(--focus-offset);
+}
+
+/* Шкала заголовків: телефон до 719 px, ноутбук від 720 px */
+h1, h2, h3 { font-family: var(--font-display); overflow-wrap: break-word; }
+h1 { margin: 0; font-weight: 700; font-size: var(--font-size-h1-mobile); line-height: var(--line-height-h1-mobile); letter-spacing: -0.01em; }
+h2 { margin: 0; font-weight: 700; font-size: var(--font-size-h2-mobile); line-height: var(--line-height-h2-mobile); }
+h3 { margin: 0; font-weight: 600; font-size: var(--font-size-h3-mobile); line-height: var(--line-height-h3-mobile); }
+h4 { margin: 0; font-family: var(--font-sans); font-weight: 700; font-size: var(--font-size-h4-mobile); line-height: var(--line-height-h4-mobile); }
+@media (min-width: 720px) {
+  h1 { font-size: var(--font-size-h1); line-height: var(--line-height-h1); }
+  h2 { font-size: var(--font-size-h2); line-height: var(--line-height-h2); }
+  h3 { font-size: var(--font-size-h3); line-height: var(--line-height-h3); }
+  h4 { font-size: var(--font-size-h4); line-height: var(--line-height-h4); }
+}
+
+/* Контейнер сторінки */
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding-inline: var(--space-6);
+}
+
+/* Прихований текст для програм читання з екрана */
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+/* Спільні частини (шапка, футер, «Перейти до змісту») — крок 2 плану. */
+
+/* ---------- «Перейти до змісту» ---------- */
+.skip-link {
+  position: absolute;
+  left: var(--space-4);
+  top: var(--space-2);
+  z-index: var(--z-skip);
+  transform: translateY(-200%);
+  padding: var(--space-3) var(--space-4);
+  background: var(--card);
+  color: var(--text);
+  font-weight: 700;
+  border: var(--border-width) solid var(--border-strong);
+  border-radius: var(--radius-md);
+}
+.skip-link:focus { transform: none; }
+
+/* ---------- Шапка ---------- */
+.site-header {
+  position: relative;
+  z-index: var(--z-header);
+  background: var(--card);
+  border-bottom: var(--border-width) solid var(--border);
+}
+.site-header__bar {
+  min-height: var(--header-height);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+  padding-block: var(--space-3);
+}
+.site-logo {
+  min-height: var(--target-min);
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: var(--font-size-h4);
+  line-height: var(--line-height-h4);
+  color: var(--text);
+  text-decoration: none;
+}
+.site-logo:hover { color: var(--text); }
+
+.site-nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+}
+.site-nav__link {
+  min-height: var(--target-min);
+  display: inline-flex;
+  align-items: center;
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  border-bottom: var(--border-width-strong) solid transparent;
+}
+.site-nav__link:hover { color: var(--text); border-bottom-color: var(--border-strong); }
+.site-nav__link[aria-current="page"] { border-bottom-color: var(--accent); }
+
+.site-header__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+.site-header__actions .ds-btn { min-height: var(--target-min); }
+
+.ds-ico { width: var(--icon-sm); height: var(--icon-sm); flex: 0 0 auto; }
+.theme-toggle .icon-sun { display: none; }
+.theme-toggle[aria-pressed="true"] .icon-sun { display: inline; }
+.theme-toggle[aria-pressed="true"] .icon-moon { display: none; }
+
+.menu-toggle { display: none; }
+
+/* Учень у закритій частині курсу */
+.site-user {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+  color: var(--text-muted);
+}
+
+/* Телефон: 1-й рядок — логотип; 2-й — «Меню» ліворуч і тема праворуч; меню розкривається під ними */
+@media (max-width: 719px) {
+  .site-header__bar { padding-block: var(--space-2); gap: var(--space-2); }
+  .site-logo { width: 100%; }
+  .menu-toggle { display: inline-flex; order: 1; }
+  .site-header__actions { order: 2; margin-left: auto; }
+  .site-header__actions .ds-btn--primary,
+  .site-header__actions .ds-btn--secondary { display: none; }
+  .site-nav { display: none; width: 100%; order: 3; padding-bottom: var(--space-2); }
+  .site-header.is-open .site-nav { display: block; }
+  .site-nav__list { flex-direction: column; gap: 0; }
+  .site-nav__link {
+    display: flex;
+    width: 100%;
+    border-bottom: var(--border-width) solid var(--border);
+  }
+  .site-nav__link[aria-current="page"] { border-bottom: var(--border-width-strong) solid var(--accent); }
+  .site-nav__cta { display: flex; flex-direction: column; gap: var(--space-2); padding-top: var(--space-4); }
+}
+@media (min-width: 720px) {
+  .site-nav { order: 2; }
+  .site-header__actions { order: 3; }
+  .site-nav__cta { display: none; }
+}
+
+/* ---------- Основний вміст ---------- */
+.site-main { display: block; padding-block: var(--space-10) var(--space-16); }
+.site-main:focus { outline: none; }
+
+/* ---------- Футер ---------- */
+.site-footer {
+  border-top: var(--border-width) solid var(--border);
+  color: var(--text-muted);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+}
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2) var(--space-6);
+  padding-block: var(--space-6);
+}
+.site-footer__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-6);
+}
+.site-footer a { min-height: var(--target-min); display: inline-flex; align-items: center; }
+.site-footer p { margin: 0; }
+
+/* ---------- Загальні дрібниці ---------- */
+.muted { color: var(--text-muted); }
+.small { font-size: var(--font-size-small); line-height: var(--line-height-small); }
+.measure { max-width: var(--measure-text); }
+p { margin: 0; }
+.btn-row { display: flex; flex-wrap: wrap; gap: var(--space-4); }
+.eyebrow { font-size: var(--font-size-small); line-height: var(--line-height-small); font-weight: 600; color: var(--text-muted); }
+.lead { max-width: var(--measure-text); color: var(--text-muted); font-size: var(--font-size-lead-mobile); line-height: var(--line-height-lead-mobile); }
+@media (min-width: 720px) { .lead { font-size: var(--font-size-lead); line-height: var(--line-height-lead); } }
+
+.card {
+  background: var(--card);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-md);
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  min-width: 0;
+}
+.card__title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: var(--font-size-h4-mobile);
+  line-height: var(--line-height-h4-mobile);
+}
+@media (min-width: 720px) { .card__title { font-size: var(--font-size-h4); line-height: var(--line-height-h4); } }
+.card__action { align-self: flex-start; margin-top: var(--space-2); }
+
+.card-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min)), 1fr));
+  gap: var(--space-4);
+}
+.card-grid--wide { grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min-wide)), 1fr)); }
+@media (min-width: 720px) { .card-grid { gap: var(--space-6); } }
+
+.code-block {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: var(--font-size-small);
+  line-height: var(--line-height-small);
+  background: var(--code-bg);
+  color: var(--text);
+  border-radius: var(--radius-sm);
+  padding: var(--space-4);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Головна ---------- */
+.home__stack { display: flex; flex-direction: column; gap: var(--space-16); }
+.home__section { display: flex; flex-direction: column; gap: var(--space-6); }
+.home__section:focus { outline: none; }
+
+.hero { display: flex; flex-wrap: wrap; gap: var(--space-10); align-items: center; }
+.hero__text { flex: 1 1 var(--panel-min); min-width: 0; display: flex; flex-direction: column; gap: var(--space-6); }
+.trio { flex: 1 1 var(--panel-min); gap: var(--space-4); }
+.trio .ds-tabpanel p + p { margin-top: var(--space-2); }
+
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--panel-min)), 1fr));
+  gap: var(--space-6);
+}
+.preview { margin: 0; display: flex; flex-direction: column; gap: var(--space-2); }
+.preview--wide { grid-column: 1 / -1; }
+.preview__box {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-width: none;
+  padding: var(--space-6);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--card);
+}
+.preview__box > p, .preview__box > pre { margin: 0; }
+.preview__box--plain { background: var(--bg); }
+.preview__label { margin: 0; font-weight: 700; }
+.preview .lesson-safety { margin: 0; }
+.answer { display: flex; flex-direction: column; gap: var(--space-2); padding: var(--space-4); border-radius: var(--radius-sm); background: var(--code-bg); }
+.answer > p { margin: 0; }
+.answer__head { font-weight: 700; }
+.preview figcaption { color: var(--text-muted); font-size: var(--font-size-small); line-height: var(--line-height-small); }
+
+.module-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--card-min-wide)), 1fr));
+  gap: var(--space-4);
+}
+.module { flex-direction: row; align-items: flex-start; gap: var(--space-4); padding: var(--space-4); }
+.module > div { display: flex; flex-direction: column; gap: var(--space-1); min-width: 0; }
+.module__num {
+  flex: 0 0 var(--badge-size);
+  height: var(--badge-size);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-pill);
+  background: var(--accent-soft);
+  color: var(--text);
+  font-weight: 700;
+}
+.badge-required {
+  display: inline-flex;
+  vertical-align: middle;
+  margin-left: var(--space-2);
+  padding: var(--space-half) var(--space-2);
+  border-radius: var(--radius-pill);
+  background: var(--safety-soft);
+  color: var(--safety-text);
+  font-size: var(--font-size-caption);
+  line-height: var(--line-height-caption);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.safety-block {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  padding: var(--space-6);
+  border-radius: var(--radius-md);
+  background: var(--safety-soft);
+  color: var(--safety-text);
+}
+.safety-block h2 { margin-bottom: var(--space-2); }
+.safety-block__icon {
+  flex: 0 0 var(--badge-size);
+  height: var(--badge-size);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--safety);
+  color: var(--text-on-safety);
+}
+@media (min-width: 720px) { .safety-block { padding: var(--space-10); } }
+
+.cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--card);
+}
+.cta > div { display: flex; flex-direction: column; gap: var(--space-2); }
+@media (min-width: 720px) { .cta { padding: var(--space-10); } }
+
+/* ---------- Крок 4: форма заявки й сторінка «Дякуємо» ---------- */
+.page-narrow { display: flex; flex-direction: column; gap: var(--space-6); max-width: var(--measure-text); }
+.page-narrow > h1, .page-narrow > h2, .page-narrow > p { margin: 0; }
+.field-short { max-width: calc(var(--control-height) * 3); }
+.ds-check input:focus-visible { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
+.ds-summary:focus { outline: var(--focus-width) solid var(--focus); outline-offset: var(--focus-offset); }
+.ds-field__error .ds-ico { flex: 0 0 auto; }
+.steps-list { margin: 0; padding-left: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); }
+.ds-summary a:hover { color: var(--error-text); text-decoration-thickness: var(--focus-width); }
+
+/* ---------- Крок 5: текстові сторінки (для дорослих, політика) ---------- */
+.page-stack { display: flex; flex-direction: column; gap: var(--space-10); }
+.text-section { display: flex; flex-direction: column; gap: var(--space-3); }
+.text-section > h1, .text-section > h2, .text-section > p { margin: 0; }
+.bullet-list { margin: 0; padding-left: var(--space-6); display: flex; flex-direction: column; gap: var(--space-3); }
+.card .steps-list, .card .bullet-list { margin-top: var(--space-2); }
+
+/* ---------- Крок 6: вхід і «Доступу поки немає» ---------- */
+.login-card { gap: var(--space-4); }
+.login-card > p { margin: 0; }
+.ds-btn .ds-ico { flex: 0 0 auto; }
+.notice { display: flex; gap: var(--space-2); align-items: flex-start; font-weight: 600; }
+
+/* ---------- Крок 7: закрита частина курсу ---------- */
+.crumbs { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--space-2); font-size: var(--font-size-small); line-height: var(--line-height-small); color: var(--text-muted); }
+.crumbs li { display: inline-flex; align-items: center; gap: var(--space-2); }
+.crumbs li + li::before { content: "›"; color: var(--text-muted); }
+.crumbs a { display: inline-flex; align-items: center; min-height: var(--target-min); }
+.crumbs [aria-current="page"] { color: var(--text); font-weight: 600; }
+
+.course-modules { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-4); }
+.course-module { flex-direction: row; align-items: flex-start; gap: var(--space-4); }
+.course-module--open { border: var(--border-width-strong) solid var(--accent); }
+.course-module__body { display: flex; flex-direction: column; gap: var(--space-2); min-width: 0; flex: 1 1 auto; }
+.course-module__body > p { margin: 0; max-width: var(--measure-text); }
+.course-lessons { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-1); }
+.course-lessons li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); }
+.course-lessons a { display: inline-flex; align-items: center; min-height: var(--target-min); }
+.course-lessons .is-locked { color: var(--text-muted); flex-wrap: nowrap; align-items: flex-start; }
+.course-lessons .is-locked .ds-ico { flex: 0 0 auto; margin-top: var(--space-half); }
+.course-module .ds-mini { max-width: var(--measure-text); }
+.course-module .ds-chip { align-self: flex-start; }
+
+.progress-title { font-family: var(--font-sans); font-size: var(--font-size-h4-mobile); line-height: var(--line-height-h4-mobile); font-weight: 700; }
+.ds-progress > p { margin: 0; }
+.lesson-cards { list-style: none; }
+.lesson-cards > li { display: flex; }
+.lesson-cards .ds-lesson { flex: 1 1 auto; }
+.ds-lesson__title { font-family: var(--font-sans); }
+
+.lesson-page { display: flex; flex-direction: column; gap: var(--space-6); }
+.lesson-layout { display: flex; flex-direction: column; gap: var(--space-8); }
+.lesson-aside { padding: var(--space-4); gap: var(--space-2); }
+.lesson-aside__title { margin: 0; font-weight: 700; }
+.aside-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-1); }
+.aside-list a { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); min-height: var(--target-min); padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); color: var(--text); text-decoration: none; }
+.aside-list a:hover { background: var(--accent-soft); }
+.aside-list a[aria-current="page"] { background: var(--accent-soft); font-weight: 700; box-shadow: inset var(--border-width-strong) 0 0 var(--accent); }
+@media (min-width: 1280px) {
+  .lesson-layout { display: grid; grid-template-columns: var(--aside-width) minmax(0, 1fr); gap: var(--space-10); align-items: start; }
+  .lesson-aside { position: sticky; top: var(--space-6); }
+}
+
+.lesson-main { display: flex; flex-direction: column; gap: var(--space-10); min-width: 0; }
+.lesson-head { display: flex; flex-direction: column; gap: var(--space-2); }
+.lesson-head > p { margin: 0; }
+.lesson-title { font-size: var(--font-size-h2-mobile); line-height: var(--line-height-h2-mobile); }
+@media (min-width: 720px) { .lesson-title { font-size: var(--font-size-h2); line-height: var(--line-height-h2); } }
+.lesson-section { display: flex; flex-direction: column; gap: var(--space-3); max-width: var(--measure-text); }
+.lesson-section--wide { max-width: none; }
+.lesson-section > p, .lesson-section > h2 { margin: 0; }
+.lesson-safety { padding: var(--space-6); }
+.lesson-safety .text-section { gap: var(--space-1); }
+.safety-title { font-weight: 700; }
+
+.prompt-pair { max-width: none; }
+.compare { display: grid; grid-template-columns: 1fr; gap: var(--space-4); }
+@media (min-width: 720px) { .compare { grid-template-columns: 1fr 1fr; } }
+.compare__col { display: flex; flex-direction: column; gap: var(--space-2); min-width: 0; }
+.mark { margin: 0; display: inline-flex; align-items: center; gap: var(--space-2); font-weight: 700; }
+.mark--bad { color: var(--error); }
+.mark--good { color: var(--success); }
+.btn-row--center { align-items: center; }
+.ds-prompt > p { margin: 0; }
+.ds-tab__dot { display: inline-block; vertical-align: middle; margin-right: var(--space-2); }
+.trio-card { gap: var(--space-2); }
+.trio-card p { margin: 0; }
+
+.reveal summary { min-height: var(--target-min); display: flex; align-items: center; font-weight: 700; cursor: pointer; }
+.reveal p { margin: var(--space-2) 0 0; max-width: var(--measure-text); }
+
+.lesson-task { gap: var(--space-4); }
+.lesson-task > p { margin: 0; max-width: var(--measure-text); }
+.lesson-task__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); }
+.lesson-task .steps-list { max-width: var(--measure-text); }
+.draft { min-height: calc(var(--control-height) * 3); resize: vertical; }
+.draft-hint { margin: 0; padding: var(--space-2) var(--space-3); border-radius: var(--radius-sm); background: var(--safety-soft); color: var(--safety-text); }
+
+.quiz-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-6); }
+.quiz-item { display: flex; flex-direction: column; gap: var(--space-2); }
+.quiz-item > p { margin: 0; }
+.quiz-feedback { display: flex; gap: var(--space-2); align-items: flex-start; font-weight: 600; }
+.quiz-feedback:empty { display: none; }
+.quiz-feedback.is-ok { color: var(--success); }
+.quiz-feedback.is-err { color: var(--error); }
+
+.agree { display: flex; flex-direction: column; gap: var(--space-2); padding-top: var(--space-4); border-top: var(--border-width) solid var(--border); }
+.agree p { margin: 0; }
+.agree .ds-check { font-weight: 700; min-height: var(--target-min); align-items: center; }
+
+.lesson-end { display: flex; flex-direction: column; gap: var(--space-4); padding-top: var(--space-6); border-top: var(--border-width) solid var(--border); }
+.lesson-end > p { margin: 0; }
+
+/* ---------- Уроки всіх модулів (16.12.2026): колір інструмента в прикладі промпту ---------- */
+.ds-prompt__dot--codex { background: var(--tool-codex); }
+.ds-prompt__dot--gemini { background: var(--tool-gemini); }
+.lesson-section .code-block, .lesson-section pre { margin: 0; }

@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Залишити заявку на курс — ШІ-Лабораторія</title>
+<script>
+  /* Тема до першого малювання, щоб не блимало. Без збереженого вибору — системна тема. */
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/bundle.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html#modules">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="adults.html">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--primary" href="apply.html" aria-current="page">Залишити заявку на курс</a>
+        <a class="ds-btn ds-btn--secondary" href="login.html">Увійти до курсу</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="ds-btn ds-btn--secondary" href="login.html">Увійти до курсу</a>
+      <!-- У course/ замість кнопки вище:
+      <span class="site-user"><span>[Ім’я учня]</span></span>
+      <a class="ds-btn ds-btn--secondary" href="../logout">Вийти</a>
+      -->
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main" tabindex="-1">
+  <div class="container page-narrow">
+    <h1>Залишити заявку на курс</h1>
+    <p class="lead measure">Залиш заявку — учитель додасть тебе до класу. Ми просимо лише ім’я, вік і контакт.</p>
+
+    <form class="ds-form" id="apply-form" action="apply-thanks.html" method="post" novalidate>
+      <div class="ds-summary" id="apply-summary" tabindex="-1" hidden>
+        <strong>Перевір форму: є помилки.</strong>
+        <ul></ul>
+      </div>
+
+      <div class="ds-field">
+        <label class="ds-field__label" for="f-name">Ім’я</label>
+        <p class="ds-field__hint" id="f-name-hint">Лише ім’я, без прізвища.</p>
+        <input class="ds-input" id="f-name" name="name" type="text" autocomplete="given-name" maxlength="40" aria-describedby="f-name-hint" data-error="Введи ім’я.">
+        <p class="ds-field__error" id="f-name-error" hidden><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span></span></p>
+      </div>
+
+      <div class="ds-field">
+        <label class="ds-field__label" for="f-age">Вік</label>
+        <p class="ds-field__hint" id="f-age-hint">Курс для учнів 14–18 років.</p>
+        <input class="ds-input field-short" id="f-age" name="age" type="text" inputmode="numeric" maxlength="2" autocomplete="off" aria-describedby="f-age-hint">
+        <p class="ds-field__error" id="f-age-error" hidden><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span></span></p>
+      </div>
+
+      <div class="ds-field">
+        <label class="ds-field__label" for="f-email">Контакт для зв’язку (email)</label>
+        <p class="ds-field__hint" id="f-email-hint">Якщо тобі менше 18 — email батьків або опікуна.</p>
+        <input class="ds-input" id="f-email" name="email" type="email" autocomplete="email" maxlength="100" aria-describedby="f-email-hint" data-error="Перевір email: він має виглядати як name@example.com.">
+        <p class="ds-field__error" id="f-email-error" hidden><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span></span></p>
+      </div>
+
+      <div class="ds-field">
+        <label class="ds-check" for="f-consent">
+          <input type="checkbox" id="f-consent" name="consent" data-error="Без згоди ми не можемо прийняти заявку.">
+          <span>Погоджуюся на обробку моїх даних (ім’я, вік, контакт) лише для зарахування на курс. <a href="privacy.html">Політика конфіденційності</a></span>
+        </label>
+        <p class="ds-field__error" id="f-consent-error" hidden><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg><span></span></p>
+      </div>
+
+      <div class="btn-row">
+        <button type="submit" class="ds-btn ds-btn--primary">Залишити заявку на курс</button>
+      </div>
+      <p class="small muted">Після заявки вчитель напише на вказаний email. Доступ до уроків він відкриє, коли батьки дадуть згоду. <a href="adults.html#consent">Як працює згода</a></p>
+    </form>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="adults.html">Для батьків і вчителів</a></li>
+        <li><a href="privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

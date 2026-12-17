@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Для батьків і вчителів — ШІ-Лабораторія</title>
+<script>
+  /* Тема до першого малювання, щоб не блимало. Без збереженого вибору — системна тема. */
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/bundle.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html#modules">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="adults.html" aria-current="page">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--primary" href="apply.html">Залишити заявку на курс</a>
+        <a class="ds-btn ds-btn--secondary" href="login.html">Увійти до курсу</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="ds-btn ds-btn--secondary" href="login.html">Увійти до курсу</a>
+      <!-- У course/ замість кнопки вище:
+      <span class="site-user"><span>[Ім’я учня]</span></span>
+      <a class="ds-btn ds-btn--secondary" href="../logout">Вийти</a>
+      -->
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main" tabindex="-1">
+  <div class="container page-stack">
+    <div class="text-section">
+      <h1>Для батьків і вчителів</h1>
+      <p class="lead">Як курс дбає про безпеку дітей, як працює згода і як почати працювати з курсом у класі.</p>
+    </div>
+
+    <ul class="card-grid card-grid--wide">
+      <li class="card" id="parents">
+        <h2 class="card__title">Батькам</h2>
+        <ul class="bullet-list">
+          <li>Курс для учнів 14–18 років. ChatGPT вимагає згоди батьків або опікунів для користувачів до 18 років, тому перед практикою потрібна ваша письмова згода.</li>
+          <li>Модуль «Безпека та етика» обов’язковий: діти вчаться не вводити особисті дані, перевіряти факти й чесно позначати, що зроблено з ШІ.</li>
+          <li>Курс працює на безкоштовних тарифах ChatGPT, Codex і Gemini — нічого купувати не потрібно.</li>
+          <li>ChatGPT має батьківський контроль: можна обмежити години користування й неприйнятний вміст.</li>
+        </ul>
+      </li>
+      <li class="card" id="teachers">
+        <h2 class="card__title">Вчителям</h2>
+        <ol class="steps-list">
+          <li>Створіть клас у Google Classroom і дайте учням код класу.</li>
+          <li>Зберіть згоди батьків — так, як прийнято у вашому закладі.</li>
+          <li>Почніть з модулів 1 і 2; практику з інструментами відкривайте після модуля «Безпека та етика».</li>
+          <li>Уроки з Codex проводьте в комп’ютерному класі: на безкоштовному тарифі Codex працює лише в застосунку для комп’ютера, а ліміт відновлюється з часом — ставте короткі завдання й тримайте запасне.</li>
+          <li>Щоб учні користувалися Gemini через Classroom, попросіть адміністратора шкільного Google Workspace відкрити їм доступ.</li>
+        </ol>
+      </li>
+    </ul>
+
+    <section class="text-section measure" id="consent" aria-labelledby="consent-title">
+      <h2 id="consent-title">Як працює згода</h2>
+      <ol class="steps-list">
+        <li>Учень залишає <a href="apply.html">заявку на курс</a>: ім’я, вік і email. Якщо йому менше 18 — email батьків або опікуна.</li>
+        <li>Учитель пише на цей email і пояснює, як дати згоду — так, як прийнято в закладі (наприклад, підписаний бланк).</li>
+        <li>Після згоди вчитель відкриває учневі доступ до уроків. Без згоди уроки залишаються закритими.</li>
+        <li>Згоду можна відкликати будь-коли: напишіть учителеві, і він закриє доступ.</li>
+      </ol>
+    </section>
+
+    <section class="text-section measure" id="login-info" aria-labelledby="login-title">
+      <h2 id="login-title">Як учень входить до курсу</h2>
+      <p>Уроки курсу закриті. Учень входить через свій <strong>шкільний акаунт Google</strong> — кнопка «Увійти до курсу» вгорі сторінки. Пароль вводиться на сторінці Google, і наш сайт його не бачить.</p>
+      <p>Від Google сайт отримує лише email і ім’я шкільного акаунта — тільки для того, щоб перевірити, чи є учень у списку тих, кому вчитель відкрив доступ. Особисті акаунти Google для входу не підходять.</p>
+    </section>
+
+    <section class="text-section measure" aria-labelledby="access-title">
+      <h2 id="access-title">Вчителям: як відкрити й закрити доступ</h2>
+      <ol class="steps-list">
+        <li>Переконайтеся, що є згода батьків.</li>
+        <li>Додайте шкільний email учня до списку дозволених у налаштуваннях хостингу сайту. Інструкцію для вашого хостингу буде додано після його вибору.</li>
+        <li>Щоб закрити доступ (учень завершив курс або батьки відкликали згоду), видаліть email зі списку.</li>
+      </ol>
+      <p class="small muted">Список дозволених email зберігається лише в налаштуваннях хостингу. Його немає в коді сторінок, тож побачити його через браузер неможливо.</p>
+    </section>
+
+    <p class="small muted measure">Детальніше про дані на цьому сайті — у <a href="privacy.html">політиці конфіденційності</a>.</p>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="adults.html" aria-current="page">Для батьків і вчителів</a></li>
+        <li><a href="privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Урок: Підготовка до НМТ — ШІ-Лабораторія</title>
+<script>
+  /* Тема до першого малювання, щоб не блимало. Без збереженого вибору — системна тема. */
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../assets/css/bundle.css">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="../../index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="../../course/index.html" aria-current="page">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="../../adults.html">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--secondary" href="../../login.html">Вийти</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <!-- Крок 8: замінити адресу на вихід хостингу (після виходу — ../../login.html). -->
+      <a class="ds-btn ds-btn--secondary" href="../../login.html">Вийти</a>
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main" tabindex="-1">
+  <div class="container lesson-page">
+    <nav aria-label="Ви тут">
+      <ol class="crumbs">
+        <li><a href="../index.html">Модулі курсу</a></li>
+        <li><a href="../module-4.html">Модуль 4. ChatGPT для навчання</a></li>
+        <li aria-current="page">Урок 3</li>
+      </ol>
+    </nav>
+    <div class="lesson-layout">
+      <aside class="card lesson-aside" aria-label="Уроки модуля 4">
+        <p class="small muted lesson-aside__title">Модуль 4. ChatGPT для навчання</p>
+        <ol class="aside-list"><li><a href="4-1.html"><span>1. ChatGPT як репетитор</span><span data-lesson-state="lesson-4-1-done"></span></a></li><li><a href="4-2.html"><span>2. План повторення й самоперевірка</span><span data-lesson-state="lesson-4-2-done"></span></a></li><li><a href="4-3.html" aria-current="page"><span>3. Підготовка до НМТ</span><span data-lesson-state="lesson-4-3-done"></span></a></li><li><a href="4-4.html"><span>4. Конспект і перевірка з підручником</span><span data-lesson-state="lesson-4-4-done"></span></a></li><li><a href="4-5.html"><span>5. Робота з текстами</span><span data-lesson-state="lesson-4-5-done"></span></a></li></ol>
+      </aside>
+      <article class="lesson-main">
+        <header class="lesson-head">
+          <p class="eyebrow">Модуль 4, урок 3</p>
+          <h1 class="lesson-title">Підготовка до НМТ</h1>
+          <p class="lead">Після уроку ти знатимеш, як ШІ може допомогти готуватися до національного мультипредметного тесту і де його межі.</p>
+        </header>
+        <section class="lesson-section" aria-labelledby="s1">
+          <h2 id="s1">Чим ШІ корисний</h2>
+          <ul class="bullet-list"><li>Пояснює тему, яку не зрозумів, кількома способами.</li><li>Складає тренувальні завдання за темою.</li><li>Розбирає твою помилку в задачі.</li><li>Допомагає скласти графік підготовки.</li></ul>
+        </section><aside class="safety-block lesson-safety" aria-label="Безпека">
+          <div class="safety-block__icon"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="text-section">
+            <p class="safety-title">Безпека</p>
+            <p>Дати реєстрації й правила складання НМТ перевіряй лише на офіційному сайті — не в чат-боті.</p>
+          </div>
+        </aside><section class="lesson-section" aria-labelledby="s2">
+          <h2 id="s2">Межі</h2>
+          <p>ШІ не знає точно, які завдання будуть на тесті, і може помилятися в датах, правилах і відповідях. Офіційні вимоги, програми й зразки завдань шукай на сайті <strong>Українського центру оцінювання якості освіти</strong> (testportal.gov.ua). Тренуйся на справжніх завданнях минулих років, а ШІ використовуй для пояснень.</p>
+        </section><section class="lesson-section lesson-section--wide" aria-labelledby="ex-title">
+          <h2 id="ex-title">Приклад промпту</h2>
+          <div class="ds-prompt prompt-pair">
+            <div class="ds-prompt__head"><span class="ds-prompt__tool"><span class="ds-prompt__dot ds-prompt__dot--chatgpt" aria-hidden="true"></span>Для ChatGPT</span></div>
+            <div class="compare">
+              <div class="compare__col"><p class="mark mark--bad"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Так не треба</p><pre>Які завдання будуть на НМТ?</pre></div>
+              <div class="compare__col"><p class="mark mark--good"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Так краще</p><pre id="prompt-4-3">Ось задача з тренувального тесту з математики і мій розв’язок. Знайди, де я помилився, і поясни правильний спосіб: [встав задачу й розв’язок].</pre></div>
+            </div>
+            <p class="small muted">Розбирай власні помилки — це найкорисніше використання ШІ в підготовці.</p>
+            <div class="btn-row btn-row--center">
+              <button type="button" class="ds-btn ds-btn--secondary" data-copy="#prompt-4-3" data-copy-ok="Скопійовано"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>Копіювати кращий промпт</span></button>
+              <span class="ds-prompt__status" role="status"></span>
+            </div>
+          </div>
+        </section><section class="card lesson-task" aria-labelledby="task-title">
+          <div class="lesson-task__head"><h2 id="task-title">Практичне завдання</h2></div>
+          <p>Візьми 3 завдання з офіційних тренувальних матеріалів НМТ з будь-якого предмета, розв’яжи їх сам, а з ChatGPT розбери ті, де помилився. Здай розв’язки й висновки.</p>
+          
+          <div class="ds-field">
+            <label class="ds-field__label" for="draft">Чернетка відповіді</label>
+            <textarea class="ds-input draft" id="draft" rows="5" aria-describedby="draft-hint" data-draft-key="lesson-4-3-draft"></textarea>
+            <p class="draft-hint small" id="draft-hint">Чернетка зберігається лише на цьому пристрої. Перевір, чи немає в роботі особистих даних — і своїх, і чужих.</p>
+          </div>
+          <p><strong>Як здати:</strong> здай у завданні до цього уроку в Google Classroom свого класу. Учитель перевірить роботу й залишить коментар.</p>
+          <div class="btn-row btn-row--center">
+            <button type="button" class="ds-btn ds-btn--secondary" data-copy="#draft" data-copy-ok="Чернетку скопійовано — встав її в завдання в Google Classroom." data-copy-empty="Чернетка порожня: спершу виконай завдання."><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><span>Копіювати чернетку</span></button>
+            <span class="ds-prompt__status" role="status"></span>
+          </div>
+        </section>
+        <section class="lesson-end">
+          <div class="btn-row btn-row--center">
+            <button type="button" class="ds-btn ds-btn--primary" data-done-key="lesson-4-3-done" aria-pressed="false"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Позначити урок пройденим</span></button>
+            <span class="done-status small" role="status"></span>
+          </div>
+          <p class="small muted">Позначка зберігається лише на цьому пристрої й не замінює зарахування вчителем у Google Classroom.</p>
+          <nav class="btn-row" aria-label="Навігація між уроками"><a class="ds-btn ds-btn--secondary" href="4-2.html">Попередній урок: План повторення й самоперевірка</a><a class="ds-btn ds-btn--secondary" href="4-4.html">Наступний урок: Конспект і перевірка з підручником</a></nav>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="../../adults.html">Для батьків і вчителів</a></li>
+        <li><a href="../../privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Модуль 6. Gemini — ШІ-Лабораторія</title>
+<script>
+  /* Тема до першого малювання, щоб не блимало. Без збереженого вибору — системна тема. */
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="../assets/css/fonts.css">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/bundle.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script src="../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="../index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="../course/index.html" aria-current="page">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="../adults.html">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--secondary" href="../login.html">Вийти</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <!-- Крок 8: замінити адресу на вихід хостингу (після виходу — ../login.html). -->
+      <a class="ds-btn ds-btn--secondary" href="../login.html">Вийти</a>
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main" tabindex="-1">
+  <div class="container page-stack">
+    <nav aria-label="Ви тут">
+      <ol class="crumbs">
+        <li><a href="index.html">Модулі курсу</a></li>
+        <li aria-current="page">Модуль 6. Gemini</li>
+      </ol>
+    </nav>
+    <div class="text-section">
+      <h1>Модуль 6. Gemini</h1>
+      <p class="lead">Google-сервіси, картки й тести, пошук і перевірка джерел. 4 год, 4 уроки. Перед практикою пройди модуль 2 «Безпека та етика».</p>
+    </div>
+    <div class="ds-progress" data-progress-keys="lesson-6-1-done lesson-6-2-done lesson-6-3-done lesson-6-4-done">
+          <div class="ds-progress__head"><h2 class="progress-title">Модуль 6. Gemini</h2><span class="ds-field__hint" data-progress-text>0 з 4 уроків</span></div>
+          <div class="ds-progress__bar" role="progressbar" aria-label="Прогрес модуля 6" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" aria-valuetext="Пройдено 0 з 4 уроків"><div class="ds-progress__fill" style="width:0%"></div></div>
+          <ol class="ds-progress__steps"><li data-step-key="lesson-6-1-done" data-step-name="1. Gemini у Google-сервісах і Classroom"><svg class="ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>1. Gemini у Google-сервісах і Classroom</span></li><li data-step-key="lesson-6-2-done" data-step-name="2. Картки й тест з Gemini"><svg class="ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>2. Картки й тест з Gemini</span></li><li data-step-key="lesson-6-3-done" data-step-name="3. Пошук і перевірка джерел"><svg class="ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>3. Пошук і перевірка джерел</span></li><li data-step-key="lesson-6-4-done" data-step-name="4. Тріо ШІ: той самий запит у трьох інструментах"><svg class="ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg><span>4. Тріо ШІ: той самий запит у трьох інструментах</span></li></ol>
+          <p class="small muted">Позначки «пройдено» зберігаються лише на цьому пристрої й не замінюють зарахування в Google Classroom.</p>
+        </div>
+    <ol class="card-grid lesson-cards">
+        <li><a class="ds-lesson" href="lessons/6-1.html">
+          <span class="ds-lesson__meta">Модуль 6 · урок 1</span>
+          <h2 class="ds-lesson__title">Gemini у Google-сервісах і Classroom</h2>
+          <div class="ds-lesson__foot"><span data-lesson-state="lesson-6-1-done" data-lesson-card></span><span class="ds-chip ds-chip--todo"><svg class="ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg>Можна з телефона</span></div>
+        </a></li><li><a class="ds-lesson" href="lessons/6-2.html">
+          <span class="ds-lesson__meta">Модуль 6 · урок 2</span>
+          <h2 class="ds-lesson__title">Картки й тест з Gemini</h2>
+          <div class="ds-lesson__foot"><span data-lesson-state="lesson-6-2-done" data-lesson-card></span><span class="ds-chip ds-chip--todo"><svg class="ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg>Можна з телефона</span></div>
+        </a></li><li><a class="ds-lesson" href="lessons/6-3.html">
+          <span class="ds-lesson__meta">Модуль 6 · урок 3</span>
+          <h2 class="ds-lesson__title">Пошук і перевірка джерел</h2>
+          <div class="ds-lesson__foot"><span data-lesson-state="lesson-6-3-done" data-lesson-card></span></div>
+        </a></li><li><a class="ds-lesson" href="lessons/6-4.html">
+          <span class="ds-lesson__meta">Модуль 6 · урок 4</span>
+          <h2 class="ds-lesson__title">Тріо ШІ: той самий запит у трьох інструментах</h2>
+          <div class="ds-lesson__foot"><span data-lesson-state="lesson-6-4-done" data-lesson-card></span></div>
+        </a></li>
+    </ol>
+    <nav class="btn-row" aria-label="Інші модулі"><a class="ds-btn ds-btn--secondary" href="module-5.html">Модуль 5. Codex для програмування</a><a class="ds-btn ds-btn--secondary" href="module-7.html">Модуль 7. Фінальний проєкт</a></nav>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="../adults.html">Для батьків і вчителів</a></li>
+        <li><a href="../privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

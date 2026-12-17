@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Урок: Академічна доброчесність — ШІ-Лабораторія</title>
+<script>
+  /* Тема до першого малювання, щоб не блимало. Без збереженого вибору — системна тема. */
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../assets/css/bundle.css">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="../../index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="../../course/index.html" aria-current="page">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="../../adults.html">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--secondary" href="../../login.html">Вийти</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <!-- Крок 8: замінити адресу на вихід хостингу (після виходу — ../../login.html). -->
+      <a class="ds-btn ds-btn--secondary" href="../../login.html">Вийти</a>
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main" tabindex="-1">
+  <div class="container lesson-page">
+    <nav aria-label="Ви тут">
+      <ol class="crumbs">
+        <li><a href="../index.html">Модулі курсу</a></li>
+        <li><a href="../module-2.html">Модуль 2. Безпека та етика</a></li>
+        <li aria-current="page">Урок 3</li>
+      </ol>
+    </nav>
+    <div class="lesson-layout">
+      <aside class="card lesson-aside" aria-label="Уроки модуля 2">
+        <p class="small muted lesson-aside__title">Модуль 2. Безпека та етика</p>
+        <ol class="aside-list"><li><a href="2-1.html"><span>1. Особисті дані та ШІ</span><span data-lesson-state="lesson-2-1-done"></span></a></li><li><a href="2-2.html"><span>2. Фейки й перевірка фактів</span><span data-lesson-state="lesson-2-2-done"></span></a></li><li><a href="2-3.html" aria-current="page"><span>3. Академічна доброчесність</span><span data-lesson-state="lesson-2-3-done"></span></a></li><li><a href="2-4.html"><span>4. Угода учня</span><span data-lesson-state="lesson-2-4-done"></span></a></li></ol>
+      </aside>
+      <article class="lesson-main">
+        <header class="lesson-head">
+          <p class="eyebrow">Модуль 2, урок 3, обов’язковий</p>
+          <h1 class="lesson-title">Академічна доброчесність</h1>
+          <p class="lead">Після уроку ти знатимеш, коли ШІ допомагає вчитися, а коли заважає, і як чесно позначати його допомогу.</p>
+        </header>
+        <section class="lesson-section">
+          <h2>Що таке академічна доброчесність</h2>
+          <p>Це чесність у навчанні: ти здаєш власну роботу, чесно кажеш, хто й що тобі допомагало, і не видаєш чуже за своє. ШІ — помічник, як репетитор, а не автор твоєї роботи.</p>
+        </section><section class="lesson-section lesson-section--wide" aria-label="Можна і не можна">
+          <ul class="card-grid">
+            <li class="card"><h2 class="card__title mark mark--good"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Можна</h2><ul class="bullet-list"><li>Попросити пояснити тему іншими словами.</li><li>Перевірити себе запитаннями від ШІ.</li><li>Отримати поради щодо плану твору чи проєкту.</li><li>Знайти помилку й зрозуміти, чому це помилка.</li></ul></li>
+            <li class="card"><h2 class="card__title mark mark--bad"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Не можна</h2><ul class="bullet-list"><li>Здавати текст чи код від ШІ як власний.</li><li>Користуватися ШІ на контрольній, якщо вчитель не дозволив.</li><li>Вставляти в роботу джерела, яких ти не відкривав.</li><li>Приховувати, що тобі допомагав ШІ.</li></ul></li>
+          </ul>
+        </section><aside class="safety-block lesson-safety" aria-label="Правило сумніву">
+          <div class="safety-block__icon"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <div class="text-section">
+            <p class="safety-title">Правило сумніву</p>
+            <p>Не знаєш, чи можна користуватися ШІ в цьому завданні? Спитай учителя до того, як почнеш.</p>
+          </div>
+        </aside><section class="lesson-section">
+          <h2>Як позначити, що ти користувався ШІ</h2>
+          <p>Додай наприкінці роботи коротку позначку. Вона відповідає на три запитання: що зробив ШІ, що зробив ти, як ти перевірив.</p>
+          <pre class="code-block">Використання ШІ: ChatGPT допоміг скласти план. Текст я написав сам. Дати перевірив у підручнику історії.</pre>
+        </section><section class="card lesson-task" aria-labelledby="l3-quiz">
+          <h2 id="l3-quiz">Перевір себе: можна чи не можна?</h2>
+          <ol class="quiz-list"><li class="quiz-item" data-quiz-answer="yes" data-quiz-why="Так, це навчання з помічником.">
+              <p id="q0">1. Попросити ChatGPT пояснити тему, яку не зрозумів на уроці.</p>
+              <div class="ds-segment" role="group" aria-labelledby="q0">
+                <button type="button" class="ds-toggle" data-choice="yes" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Можна</span></button>
+                <button type="button" class="ds-toggle" data-choice="no" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Не можна</span></button>
+              </div>
+              <p class="quiz-feedback small" role="status"></p>
+            </li><li class="quiz-item" data-quiz-answer="no" data-quiz-why="Ні, це видавання чужої роботи за свою.">
+              <p id="q1">2. Здати есе, яке повністю написав ChatGPT, під своїм ім’ям.</p>
+              <div class="ds-segment" role="group" aria-labelledby="q1">
+                <button type="button" class="ds-toggle" data-choice="yes" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Можна</span></button>
+                <button type="button" class="ds-toggle" data-choice="no" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Не можна</span></button>
+              </div>
+              <p class="quiz-feedback small" role="status"></p>
+            </li><li class="quiz-item" data-quiz-answer="yes" data-quiz-why="Так, самоперевірка — чесне використання ШІ.">
+              <p id="q2">3. Попросити Gemini скласти тест, щоб перевірити себе перед контрольною.</p>
+              <div class="ds-segment" role="group" aria-labelledby="q2">
+                <button type="button" class="ds-toggle" data-choice="yes" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Можна</span></button>
+                <button type="button" class="ds-toggle" data-choice="no" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Не можна</span></button>
+              </div>
+              <p class="quiz-feedback small" role="status"></p>
+            </li><li class="quiz-item" data-quiz-answer="no" data-quiz-why="Ні, без дозволу вчителя на контрольній ШІ не використовуємо.">
+              <p id="q3">4. Скористатися ШІ на контрольній, бо вчитель не помітить.</p>
+              <div class="ds-segment" role="group" aria-labelledby="q3">
+                <button type="button" class="ds-toggle" data-choice="yes" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Можна</span></button>
+                <button type="button" class="ds-toggle" data-choice="no" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Не можна</span></button>
+              </div>
+              <p class="quiz-feedback small" role="status"></p>
+            </li><li class="quiz-item" data-quiz-answer="no" data-quiz-why="Ні, такі джерела можуть не існувати. Відкрий і перевір кожне.">
+              <p id="q4">5. Додати в реферат посилання, які дав ШІ, не відкриваючи їх.</p>
+              <div class="ds-segment" role="group" aria-labelledby="q4">
+                <button type="button" class="ds-toggle" data-choice="yes" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Можна</span></button>
+                <button type="button" class="ds-toggle" data-choice="no" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Не можна</span></button>
+              </div>
+              <p class="quiz-feedback small" role="status"></p>
+            </li><li class="quiz-item" data-quiz-answer="yes" data-quiz-why="Так, ти вчишся, а Codex допомагає зрозуміти помилку.">
+              <p id="q5">6. Написати код самому, а Codex попросити знайти помилку й пояснити її.</p>
+              <div class="ds-segment" role="group" aria-labelledby="q5">
+                <button type="button" class="ds-toggle" data-choice="yes" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Можна</span></button>
+                <button type="button" class="ds-toggle" data-choice="no" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Не можна</span></button>
+              </div>
+              <p class="quiz-feedback small" role="status"></p>
+            </li></ol>
+        </section><section class="card lesson-task" aria-labelledby="l3-task">
+          <div class="lesson-task__head"><h2 id="l3-task">Практичне завдання</h2></div>
+          <p>Візьми будь-яку свою домашню роботу, де ти користувався або міг би скористатися ШІ, і напиши для неї позначку про використання ШІ за зразком вище.</p>
+          <p><strong>Як здати:</strong> позначку здай у завданні до цього уроку в Google Classroom.</p>
+        </section>
+        <section class="lesson-end">
+          <div class="btn-row btn-row--center">
+            <button type="button" class="ds-btn ds-btn--primary" data-done-key="lesson-2-3-done" aria-pressed="false"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Позначити урок пройденим</span></button>
+            <span class="done-status small" role="status"></span>
+          </div>
+          <p class="small muted">Позначка зберігається лише на цьому пристрої й не замінює зарахування вчителем у Google Classroom.</p>
+          <nav class="btn-row" aria-label="Навігація між уроками"><a class="ds-btn ds-btn--secondary" href="2-2.html">Попередній урок: Фейки й перевірка фактів</a><a class="ds-btn ds-btn--secondary" href="2-4.html">Наступний урок: Угода учня</a></nav>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="../../adults.html">Для батьків і вчителів</a></li>
+        <li><a href="../../privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Урок: Угода учня — ШІ-Лабораторія</title>
+<script>
+  /* Тема до першого малювання, щоб не блимало. Без збереженого вибору — системна тема. */
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="../../assets/css/fonts.css">
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<link rel="stylesheet" href="../../assets/css/bundle.css">
+<link rel="stylesheet" href="../../assets/css/site.css">
+<script src="../../assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="../../index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="../../course/index.html" aria-current="page">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="../../adults.html">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--secondary" href="../../login.html">Вийти</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <!-- Крок 8: замінити адресу на вихід хостингу (після виходу — ../../login.html). -->
+      <a class="ds-btn ds-btn--secondary" href="../../login.html">Вийти</a>
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main" tabindex="-1">
+  <div class="container lesson-page">
+    <nav aria-label="Ви тут">
+      <ol class="crumbs">
+        <li><a href="../index.html">Модулі курсу</a></li>
+        <li><a href="../module-2.html">Модуль 2. Безпека та етика</a></li>
+        <li aria-current="page">Урок 4</li>
+      </ol>
+    </nav>
+    <div class="lesson-layout">
+      <aside class="card lesson-aside" aria-label="Уроки модуля 2">
+        <p class="small muted lesson-aside__title">Модуль 2. Безпека та етика</p>
+        <ol class="aside-list"><li><a href="2-1.html"><span>1. Особисті дані та ШІ</span><span data-lesson-state="lesson-2-1-done"></span></a></li><li><a href="2-2.html"><span>2. Фейки й перевірка фактів</span><span data-lesson-state="lesson-2-2-done"></span></a></li><li><a href="2-3.html"><span>3. Академічна доброчесність</span><span data-lesson-state="lesson-2-3-done"></span></a></li><li><a href="2-4.html" aria-current="page"><span>4. Угода учня</span><span data-lesson-state="lesson-2-4-done"></span></a></li></ol>
+      </aside>
+      <article class="lesson-main">
+        <header class="lesson-head">
+          <p class="eyebrow">Модуль 2, урок 4, обов’язковий</p>
+          <h1 class="lesson-title">Угода учня</h1>
+          <p class="lead">Останній урок модуля: прочитай правила курсу й підтверди, що виконуватимеш їх. Після цього відкривається практика.</p>
+        </header>
+        <section class="lesson-section">
+          <h2>Навіщо угода</h2>
+          <p>Угода — це короткий список правил, які ти обіцяєш виконувати під час курсу. Після неї відкриваються практичні модулі з ChatGPT, Codex і Gemini. Окремо від угоди потрібна згода твоїх батьків, якщо тобі ще немає 18.</p>
+        </section><section class="card lesson-task" aria-labelledby="l4-text">
+          <h2 id="l4-text">Угода учня ШІ-Лабораторії</h2>
+          <ol class="steps-list"><li>Я не вводжу в сервіси ШІ свої й чужі особисті дані, паролі, фото й документи.</li><li>Я перевіряю факти від ШІ в надійних джерелах, перш ніж використати чи поширити їх.</li><li>Я здаю власні роботи й чесно позначаю, як мені допомагав ШІ.</li><li>Я не користуюся ШІ на контрольних і в завданнях, де вчитель цього не дозволив.</li><li>Я запускаю й перевіряю код від Codex і не залишаю в ньому паролі чи ключі.</li><li>Я поважаю однокласників: не завантажую їхні роботи, фото чи дані в ШІ.</li><li>Якщо щось у відповіді ШІ мене налякало чи збентежило, я кажу про це вчителю або батькам.</li></ol>
+          <div class="agree">
+            <label class="ds-check" for="agree"><input type="checkbox" id="agree" data-agree-key="student-agreement" aria-describedby="agree-status"><span>Я прочитав(-ла) угоду й погоджуюся її виконувати</span></label>
+            <p class="small" id="agree-status" role="status"></p>
+          </div>
+          <p><strong>Як підтвердити для вчителя:</strong> познач завдання «Угода учня» в Google Classroom як виконане. Позначка на цьому сайті зберігається лише на твоєму пристрої.</p>
+        </section>
+        <section class="lesson-end">
+          <div class="btn-row btn-row--center">
+            <button type="button" class="ds-btn ds-btn--primary" data-done-key="lesson-2-4-done" aria-pressed="false"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Позначити урок пройденим</span></button>
+            <span class="done-status small" role="status"></span>
+          </div>
+          <p class="small muted">Позначка зберігається лише на цьому пристрої й не замінює зарахування вчителем у Google Classroom.</p>
+          <nav class="btn-row" aria-label="Навігація між уроками"><a class="ds-btn ds-btn--secondary" href="2-3.html">Попередній урок: Академічна доброчесність</a><a class="ds-btn ds-btn--secondary" href="../module-3.html">Наступний модуль: Промптинг</a></nav>
+        </section>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="../../adults.html">Для батьків і вчителів</a></li>
+        <li><a href="../../privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

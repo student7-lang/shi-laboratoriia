@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ШІ-Лабораторія — навчись працювати з ChatGPT, Codex і Gemini</title>
+<meta name="claude:search" content="Навчальний сайт курсу про ChatGPT, Codex і Gemini для учнів 14–18 років. Головна з порівнянням трьох інструментів, модулями курсу й блоком безпеки, форма заявки, сторінки для батьків і вчителів, вхід до курсу та уроки модуля «Безпека та етика». Світла й темна теми, українською.">
+<meta name="description" content="Курс для учнів 14–18 років: як безпечно й чесно працювати з ChatGPT, Codex і Gemini у навчанні та програмуванні.">
+<script>
+  try { var t = localStorage.getItem('theme'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+</script>
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/bundle.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<script src="assets/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти до змісту</a>
+
+<header class="site-header">
+  <div class="container site-header__bar">
+    <a class="site-logo" href="index.html" aria-label="ШІ-Лабораторія — на головну">ШІ-Лабораторія</a>
+    <button type="button" class="ds-toggle menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+      <svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Меню</span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Головне меню">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="index.html#modules">Модулі курсу</a></li>
+        <li><a class="site-nav__link" href="adults.html">Для батьків і вчителів</a></li>
+      </ul>
+      <div class="site-nav__cta">
+        <a class="ds-btn ds-btn--primary" href="apply.html">Залишити заявку на курс</a>
+        <a class="ds-btn ds-btn--secondary" href="login.html">Увійти до курсу</a>
+      </div>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="ds-btn ds-btn--secondary" href="login.html">Увійти до курсу</a>
+      <button type="button" class="ds-toggle theme-toggle" data-theme-toggle aria-pressed="false">
+        <svg class="ds-ico icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="ds-ico icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <span class="theme-toggle__label">Темна тема</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="site-main home" tabindex="-1">
+  <div class="container home__stack">
+
+    <!-- Перший екран -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <p class="eyebrow">Для 14–18 років · на безкоштовних тарифах</p>
+        <h1 id="hero-title">ChatGPT, Codex і Gemini: навчись працювати з AI</h1>
+        <p class="lead">Розберися, чим відрізняються три інструменти, навчися складати промпти, напиши перші програми й дізнайся, як безпечно користуватися штучним інтелектом у навчанні.</p>
+        <div class="btn-row">
+          <a class="ds-btn ds-btn--primary" href="apply.html">Залишити заявку на курс</a>
+          <a class="ds-btn ds-btn--secondary" href="#modules">Подивитися модулі</a>
+        </div>
+      </div>
+
+      <!-- Тріо ШІ -->
+      <section class="trio card" aria-labelledby="trio-title">
+        <h2 class="card__title" id="trio-title">Тріо ШІ · один запит — три відповіді</h2>
+        <pre class="code-block">Поясни, що таке змінна в Python, і покажи приклад на 3 рядки.</pre>
+        <div class="ds-tabs" role="tablist" aria-label="Інструмент">
+          <button type="button" class="ds-tab" role="tab" id="tab-chatgpt" aria-controls="trio-panel" aria-selected="true" data-tool="chatgpt"><span class="ds-tick" aria-hidden="true"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="ds-tab__dot ds-tab__dot--chatgpt" aria-hidden="true"></span>ChatGPT</button>
+          <button type="button" class="ds-tab" role="tab" id="tab-codex" aria-controls="trio-panel" aria-selected="false" tabindex="-1" data-tool="codex"><span class="ds-tick" aria-hidden="true"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="ds-tab__dot ds-tab__dot--codex" aria-hidden="true"></span>Codex</button>
+          <button type="button" class="ds-tab" role="tab" id="tab-gemini" aria-controls="trio-panel" aria-selected="false" tabindex="-1" data-tool="gemini"><span class="ds-tick" aria-hidden="true"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span class="ds-tab__dot ds-tab__dot--gemini" aria-hidden="true"></span>Gemini</button>
+        </div>
+        <div class="ds-tabpanel" role="tabpanel" id="trio-panel" aria-labelledby="tab-chatgpt" tabindex="0">
+          <div data-tool-panel="chatgpt">
+            <p>Пояснить тему простими словами, наведе приклад і запропонує запитання для самоперевірки. Найкраще підходить для навчання.</p>
+            <p class="muted small">Безкоштовно на тарифі Free, з телефона чи комп’ютера.</p>
+          </div>
+          <div data-tool-panel="codex" hidden>
+            <p>Одразу напише робочий код, пояснить кожен рядок і допоможе знайти помилку, якщо програма не запускається. Найкраще підходить для програмування.</p>
+            <p class="muted small">Безкоштовно з обліковим записом ChatGPT, з обмеженим лімітом; працює на комп’ютері.</p>
+          </div>
+          <div data-tool-panel="gemini" hidden>
+            <p>Пояснить тему й може підтягнути матеріали з Google-сервісів, наприклад зробити картки чи тест у Google Classroom. Найкраще підходить для роботи з матеріалами й пошуком.</p>
+            <p class="muted small">Безкоштовно з обліковим записом Google; у школі — якщо доступ відкрив адміністратор.</p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- Треки -->
+    <section class="home__section" aria-labelledby="tracks-title">
+      <h2 id="tracks-title">Обери свій трек</h2>
+      <ul class="card-grid">
+        <li class="card">
+          <h3 class="card__title">ШІ Старт</h3>
+          <p class="muted">Для новачків: штучний інтелект з нуля, без коду.</p>
+        </li>
+        <li class="card">
+          <h3 class="card__title">Практик</h3>
+          <p class="muted">Перші програми з Codex і впевнена робота з усіма трьома інструментами.</p>
+        </li>
+        <li class="card">
+          <h3 class="card__title">Просунутий</h3>
+          <p class="muted">Складніші проєкти для тих, хто вже програмує.</p>
+        </li>
+      </ul>
+      <p class="muted small measure">Теорія однакова для всіх, а практичні завдання підлаштовані під трек. Свій трек обираєш разом з учителем на першому занятті.</p>
+    </section>
+
+    <!-- Як виглядає урок -->
+    <section class="home__section" aria-labelledby="lesson-look-title">
+      <h2 id="lesson-look-title">Як виглядає урок</h2>
+      <div class="preview-grid">
+        <figure class="preview preview--wide">
+          <div class="preview__box ds-prompt prompt-pair" data-prompt-pair>
+            <p class="preview__label">Урок 2.1 · Особисті дані та ШІ</p>
+            <div class="ds-prompt__head">
+              <span class="ds-prompt__tool"><span class="ds-prompt__dot" aria-hidden="true"></span>Приклад промпту для ChatGPT</span>
+              <div class="ds-segment" role="group" aria-label="Мова прикладу">
+                <button type="button" class="ds-toggle" data-lang="ua" aria-pressed="true"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>UA</span></button>
+                <button type="button" class="ds-toggle" data-lang="en" aria-pressed="false"><svg class="ds-tick ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>EN</span></button>
+              </div>
+            </div>
+            <div class="compare">
+              <div class="compare__col">
+                <p class="mark mark--bad"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>Так не треба</p>
+                <pre data-ua="Я Максим Коваленко, 10-А клас, школа №12 у Харкові. Поясни фотосинтез, бо завтра контрольна." data-en="I’m Maksym Kovalenko from school 12 in Kharkiv, class 10-A. Explain photosynthesis for my test tomorrow.">Я Максим Коваленко, 10-А клас, школа №12 у Харкові. Поясни фотосинтез, бо завтра контрольна.</pre>
+              </div>
+              <div class="compare__col">
+                <p class="mark mark--good"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Так краще</p>
+                <pre id="home-good-prompt" data-ua="Поясни фотосинтез учню 10 класу. Коротко, і дай 3 запитання, щоб перевірити себе перед контрольною." data-en="Explain photosynthesis to a 10th-grade student. Keep it short and give 3 questions to check myself.">Поясни фотосинтез учню 10 класу. Коротко, і дай 3 запитання, щоб перевірити себе перед контрольною.</pre>
+              </div>
+            </div>
+            <div class="answer">
+              <p class="answer__head">Відповідь ШІ <span class="small muted">(приклад)</span></p>
+              <p>Фотосинтез — це процес, у якому рослини на світлі перетворюють вуглекислий газ і воду на глюкозу й кисень. Він відбувається в хлоропластах завдяки зеленому пігменту хлорофілу.</p>
+              <ol class="steps-list small">
+                <li>Де в клітині відбувається фотосинтез?</li>
+                <li>Які речовини рослина бере для фотосинтезу?</li>
+                <li>Який газ виділяється під час фотосинтезу?</li>
+              </ol>
+            </div>
+            <div class="btn-row btn-row--center">
+              <button type="button" class="ds-btn ds-btn--secondary" data-copy="#home-good-prompt" data-copy-ok="Скопійовано — встав у ChatGPT"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="14" height="14" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0-2 .9 2 2"/></svg><span>Копіювати кращий промпт</span></button>
+              <span class="ds-prompt__status" role="status"></span>
+            </div>
+          </div>
+          <figcaption>У кожному уроці — приклад промпту: як не треба і як краще, з відповіддю штучного інтелекту. Спробуй перемкнути мову й скопіювати промпт.</figcaption>
+        </figure>
+        <figure class="preview">
+          <div class="preview__box preview__box--plain">
+            <aside class="safety-block lesson-safety" aria-label="Безпека">
+              <div class="safety-block__icon"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+              <div class="text-section">
+                <p class="safety-title">Безпека</p>
+                <p>Перш ніж натиснути «Надіслати», перечитай запит і спитай себе: чи можна за ним дізнатися, хто я? Якщо так — прибери ці деталі.</p>
+              </div>
+            </aside>
+            <p class="preview__label">Що ніколи не вводимо в ШІ</p>
+            <ul class="bullet-list small">
+              <li>Ім’я та прізвище — свої й чужі.</li>
+              <li>Адресу, телефон, номер школи й класу.</li>
+              <li>Паролі й коди з SMS.</li>
+              <li>Фото й документи з особистими даними.</li>
+            </ul>
+          </div>
+          <figcaption>Порада з безпеки — у кожному уроці.</figcaption>
+        </figure>
+        <figure class="preview">
+          <div class="preview__box">
+            <div class="lesson-task__head"><p class="preview__label">Практичне завдання</p><span class="ds-chip ds-chip--todo"><svg class="ds-ico ds-ico--xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 18h.01"/></svg>Можна з телефона</span></div>
+            <p>Перепиши запит так, щоб у ньому не лишилося особистих даних, але задача була зрозуміла:</p>
+            <pre class="code-block">Я Оля з 9-Б, допоможи написати твір про мою вчительку Ірину Петрівну.</pre>
+            <p class="small"><strong>Як здати:</strong> вставляєш відповідь у завдання до уроку в Google Classroom свого класу. Учитель перевіряє роботу й залишає коментар.</p>
+            <p class="small muted">Після уроку натискаєш «Позначити урок пройденим» — і бачиш свій прогрес у модулі.</p>
+          </div>
+          <figcaption>Практичне завдання — здаєш у Google Classroom, учитель перевіряє й коментує.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Модулі -->
+    <section class="home__section" id="modules" aria-labelledby="modules-title" tabindex="-1">
+      <h2 id="modules-title">7 модулів курсу</h2>
+      <ol class="module-list">
+        <li class="module card"><span class="module__num" aria-hidden="true">1</span><div><h3 class="card__title">Знайомство з ШІ</h3><p class="muted small">Що таке мовні моделі, як вони «думають» і де помиляються.</p></div></li>
+        <li class="module card"><span class="module__num" aria-hidden="true">2</span><div><h3 class="card__title">Безпека та етика <span class="badge-required">Обов’язковий</span></h3><p class="muted small">Фейки, приватність, академічна доброчесність. Відкриває практику.</p></div></li>
+        <li class="module card"><span class="module__num" aria-hidden="true">3</span><div><h3 class="card__title">Промптинг</h3><p class="muted small">Як ставити запитання й завдання штучному інтелекту.</p></div></li>
+        <li class="module card"><span class="module__num" aria-hidden="true">4</span><div><h3 class="card__title">ChatGPT для навчання</h3><p class="muted small">Пояснення тем, підготовка до НМТ, конспекти.</p></div></li>
+        <li class="module card"><span class="module__num" aria-hidden="true">5</span><div><h3 class="card__title">Codex для програмування</h3><p class="muted small">Перші програми, сайти, ігри, пошук помилок у коді.</p></div></li>
+        <li class="module card"><span class="module__num" aria-hidden="true">6</span><div><h3 class="card__title">Gemini</h3><p class="muted small">Google-сервіси, зображення, пошук.</p></div></li>
+        <li class="module card"><span class="module__num" aria-hidden="true">7</span><div><h3 class="card__title">Фінальний проєкт</h3><p class="muted small">Власний проєкт з трьома інструментами — у портфоліо.</p></div></li>
+      </ol>
+      <p class="muted small measure">Уроки відкриваються після входу до курсу. <a href="login.html">Увійти до курсу</a></p>
+    </section>
+
+    <!-- Безпека -->
+    <section class="safety-block" aria-labelledby="safety-title">
+      <span class="safety-block__icon" aria-hidden="true"><svg class="ds-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/></svg></span>
+      <div>
+        <h2 id="safety-title">Безпека — з першого уроку</h2>
+        <p class="measure">Модуль «Безпека та етика» йде одразу після знайомства з ШІ і відкриває практику. У кожному уроці є порада з безпеки, а перед першим завданням ти приймаєш коротку угоду учня. Особисті дані в ШІ не вводимо ніколи.</p>
+      </div>
+    </section>
+
+    <!-- Для дорослих -->
+    <section class="home__section" aria-labelledby="adults-title">
+      <h2 id="adults-title">Для дорослих</h2>
+      <ul class="card-grid card-grid--wide">
+        <li class="card">
+          <h3 class="card__title">Батькам</h3>
+          <p class="muted">Курс для учнів 14–18 років; до 18 років потрібна ваша згода. Модуль «Безпека та етика» обов’язковий, а курс працює на безкоштовних тарифах.</p>
+          <a class="ds-btn ds-btn--secondary card__action" href="adults.html#consent">Як працює згода</a>
+        </li>
+        <li class="card">
+          <h3 class="card__title">Вчителям</h3>
+          <p class="muted">Створіть клас у Google Classroom, відкрийте учням доступ до курсу, а завдання давайте й перевіряйте в Classroom.</p>
+          <a class="ds-btn ds-btn--secondary card__action" href="adults.html#teachers">Інструкція: як створити клас</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Заклик -->
+    <section class="cta" aria-labelledby="cta-title">
+      <div>
+        <h2 id="cta-title">Готовий почати?</h2>
+        <p class="muted">Залиш заявку — учитель додасть тебе до класу.</p>
+      </div>
+      <a class="ds-btn ds-btn--primary" href="apply.html">Залишити заявку на курс</a>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container site-footer__inner">
+    <p>© 2026 Школа геніїв · курс «Всі можливості AI для роботи: реальні задачі та їхні рішення»</p>
+    <nav aria-label="Нижнє меню">
+      <ul class="site-footer__list">
+        <li><a href="adults.html">Для батьків і вчителів</a></li>
+        <li><a href="privacy.html">Політика конфіденційності</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
